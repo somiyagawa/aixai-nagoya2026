@@ -2440,7 +2440,7 @@ window.W95_MAT={"02e": "data:image/webp;base64,UklGRhpUAgBXRUJQVlA4IA5UAgCQoAidA
     document.body.appendChild(focusEl);
     taskbar = el('div'); taskbar.id = 'w95-taskbar';
     taskbar.innerHTML = `<div id="w95-start">${ico('ankh', 24)}<span>スタート</span></div><div id="w95-tasks"></div>
-      <div id="w95-tray"><span class="tbtn" data-nav="prev" title="戻る"><i class="ico s16 g-prev"></i></span><span class="tbtn" data-nav="next" title="次へ"><i class="ico s16 g-next"></i></span><span class="tbtn" id="w95-snd" title="効果音の入／切">${ico('speaker', 16)}</span><span style="padding:0 2px">JP</span><span id="w95-clock"></span></div>`;
+      <div id="w95-tray"><span class="tbtn" data-nav="prev" title="戻る"><i class="ico s16 g-prev"></i></span><span class="tbtn" data-nav="next" title="次へ"><i class="ico s16 g-next"></i></span><span class="tbtn" id="w95-snd" title="効果音の入／切">${ico('speaker', 16)}</span><a href="en/" onclick="this.href='en/'+location.hash" title="English version" style="padding:0 2px;color:inherit;text-decoration:none;cursor:pointer">JP</a><span id="w95-clock"></span></div>`;
     layer.appendChild(taskbar);
     tasksEl = $('#w95-tasks', taskbar);
     deckTask = el('div', 'task active', `${ico('doc', 24)}<span>AI×古代言語.ppt</span>`);
