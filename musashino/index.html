@@ -2745,6 +2745,47 @@ window.W95_NOTEFONTS = function (w) {
     (w.document.head || w.document.documentElement).appendChild(st);
   } catch (e) {}
 };
+
+/* speaker view: drive the slides from the notes window. Arrow keys, PageUp/PageDown (presentation clickers), Space,
+   N/P and two buttons move the main presentation, as the tray buttons do. */
+(function () {
+  const base = window.W95_NOTEFONTS;
+  window.W95_NOTEFONTS = function (w) {
+    try { if (base) base(w); } catch (e) {}
+    try {
+      const go = d => { try { if (d > 0) window.Reveal.next(); else window.Reveal.prev(); } catch (e) {} };
+      const NEXT = ['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Spacebar', 'n', 'N'];
+      const PREV = ['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace', 'p', 'P'];
+      w.addEventListener('keydown', e => {
+        const t = e.target || {};
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName || '') || t.isContentEditable) return;
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        const d = NEXT.indexOf(e.key) >= 0 ? 1 : PREV.indexOf(e.key) >= 0 ? -1 : 0;
+        if (!d) return;
+        e.preventDefault(); e.stopImmediatePropagation();
+        go(d);
+      }, true);
+      const doc = w.document;
+      const add = () => {
+        if (doc.getElementById('w95-notes-nav')) return;
+        const bar = doc.createElement('div');
+        bar.id = 'w95-notes-nav';
+        bar.style.cssText = 'position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:2147483647;display:flex;gap:12px';
+        [['◀ Prev', -1, 'Previous (← / PageUp)'], ['Next ▶', 1, 'Next (→ / PageDown / Space)']].forEach(([label, d, tip]) => {
+          const b = doc.createElement('button');
+          b.textContent = label; b.title = tip;
+          b.style.cssText = 'font:600 18px Helvetica,Arial,sans-serif;padding:10px 28px;border-radius:8px;border:1px solid #9aa;'
+            + 'background:#1f2a33;color:#fff;cursor:pointer;opacity:.92';
+          b.addEventListener('click', ev => { ev.preventDefault(); go(d); try { b.blur(); w.focus(); } catch (e) {} });
+          bar.appendChild(b);
+        });
+        (doc.body || doc.documentElement).appendChild(bar);
+      };
+      if (doc.body) add(); else w.addEventListener('DOMContentLoaded', add);
+      w.setTimeout(add, 800);
+    } catch (e) {}
+  };
+})();
 </script>
 <script>/* Interactive parts of the Nagoya deck: source notes, speaker memo, vote, sign input,
    Meroitic keyboard, gap restoration viewer, recount of the public evaluation data. */
