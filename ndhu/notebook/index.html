@@ -508,6 +508,25 @@ html.nb,html.nb body{background:#E6DCC6}
 .nb #ui-nav #pos{color:#55506A}
 .nb #halluc .g3{margin-top:22px!important}
 
+/* a little Chinese calligraphy: brush strokes, practice-grid squares, red seals */
+.nb{--brush:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 40' preserveAspectRatio='none'%3E%3Cpath d='M4 22C10 8 40 4 90 8c100 8 210 0 330 4l0 22c-110 2-210 6-320 4C60 37 16 36 4 22z M410 10c60 2 120 5 186 6-60 3-124 3-186 1z M405 19c70 1 120 2 170 4-56 3-112 3-170 2z M408 28c50 0 90 0 140-2-46 5-92 6-140 5z'/%3E%3C/svg%3E")}
+.nb .rule,.nb .rule-c,.nb .rule-a{height:15px;width:124px;border-radius:0;-webkit-mask:var(--brush) center/100% 100% no-repeat;mask:var(--brush) center/100% 100% no-repeat;transform:rotate(-1.4deg);margin-bottom:14px}
+.nb .ltrack{height:16px;background:none}
+.nb .lfill{height:16px;-webkit-mask:var(--brush) center/100% 100% no-repeat;mask:var(--brush) center/100% 100% no-repeat}
+.nb .sec-div .dt::after,.nb .cover .ct::after{content:'';display:block;width:780px;height:36px;margin-top:4px;background:#221E33;-webkit-mask:var(--brush) center/100% 100% no-repeat;mask:var(--brush) center/100% 100% no-repeat;transform:rotate(-.8deg);clip-path:inset(0 100% 0 0)}
+.nb .cover .ct::after{width:560px;height:28px;margin-top:8px}
+.nb .slide.play.sec-div .dt::after,.nb .slide.play.cover .ct::after{clip-path:none;animation:brushin .75s cubic-bezier(.3,.7,.2,1) 1.5s both}
+@keyframes brushin{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.nb .sec-div .dz{margin-top:18px;line-height:1.5}
+.nb .sec-div .dz .ch.cjk{width:1.36em;height:1.36em;line-height:1.36em;text-align:center;margin:0 6px 8px 0;color:#221E33;border:2.5px solid rgba(214,63,37,.8);border-radius:3px;background:linear-gradient(to right,rgba(214,63,37,0) calc(50% - 1px),rgba(214,63,37,.34) calc(50% - 1px),rgba(214,63,37,.34) calc(50% + 1px),rgba(214,63,37,0) calc(50% + 1px)),linear-gradient(to bottom,rgba(214,63,37,0) calc(50% - 1px),rgba(214,63,37,.34) calc(50% - 1px),rgba(214,63,37,.34) calc(50% + 1px),rgba(214,63,37,0) calc(50% + 1px)),linear-gradient(45deg,rgba(214,63,37,0) calc(50% - .8px),rgba(214,63,37,.22) calc(50% - .8px),rgba(214,63,37,.22) calc(50% + .8px),rgba(214,63,37,0) calc(50% + .8px)),linear-gradient(-45deg,rgba(214,63,37,0) calc(50% - .8px),rgba(214,63,37,.22) calc(50% - .8px),rgba(214,63,37,.22) calc(50% + .8px),rgba(214,63,37,0) calc(50% + .8px)),#FFFDF6}
+.seal{display:none}
+.nb .seal{display:flex;align-items:center;justify-content:center;position:absolute;z-index:1;background:#D63F25;color:#FFFDF6;font:700 52px/1.05 'LXGW WenKai TC','Noto Serif TC',serif;writing-mode:vertical-rl;border-radius:7px 11px 6px 12px;box-shadow:inset 0 0 0 3px #D63F25,inset 0 0 0 5.5px rgba(255,253,246,.92);transform:rotate(-3deg);opacity:0}
+.nb .slide.play .seal{opacity:.93;animation:sealin .55s cubic-bezier(.2,1.5,.4,1) 1.9s both}
+@keyframes sealin{from{opacity:0;transform:rotate(-15deg) scale(2.3)}to{opacity:.93;transform:rotate(-3deg) scale(1)}}
+.nb .seal-part{left:128px;top:108px;width:86px;height:86px}
+.nb .seal-name{left:432px;top:830px;width:64px;height:64px;font-size:25px;letter-spacing:1px;transform:rotate(4deg)}
+.nb #beam{mix-blend-mode:multiply;filter:blur(2px);width:260px;background:linear-gradient(90deg,rgba(34,30,51,0),rgba(34,30,51,.16) 30%,rgba(34,30,51,.42) 50%,rgba(34,30,51,.1) 64%,rgba(34,30,51,0)),repeating-linear-gradient(90deg,rgba(34,30,51,0) 0 9px,rgba(34,30,51,.12) 9px 11px)}
+
 </style>
 </head>
 <body>
@@ -521,6 +540,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <h1 class="ct a-blur" style="--i:1">AI and Digital Tools in Indigenous Language Education</h1>
 <p class="cz a-blur" style="--i:3">AI 與數位工具在原住民族語言教育中的應用</p>
 <p class="cs a-rise" style="--i:5">From endangered languages to low-resource languages — and what you can do<br>從瀕危語言到低資源語言，以及你可以做的事</p>
+<span class="seal seal-name" aria-hidden="true">宮川</span>
 <div class="cby a-rise" style="--i:7">
 <p class="en"><b>So Miyagawa 宮川 創</b></p>
 <p class="zh">University of Tsukuba 筑波大學</p>
@@ -544,6 +564,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <div class="foot"><p class="fl">AI × Indigenous Language Education ｜ AI × 族語教育</p><p class="pg"></p></div>
 </section>
 <section id="p1" class="slide sec-div" aria-label="Slide 3 of 43">
+<span class="seal seal-part" aria-hidden="true">壹</span>
 <p class="kick a-fade" style="--i:0">Part 1 ｜ 第一部分</p>
 <h1 class="dt a-blur" style="--i:1">Endangered languages</h1>
 <p class="dz a-blur" style="--i:3">瀕危語言</p>
@@ -626,6 +647,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <p class="sq a-rise" style="--i:5">Place names · plants and medicine · songs · jokes · prayers · the way elders teach<br>地名・植物與醫藥・歌謠・笑話・祈禱・長輩教導的方式</p>
 </section>
 <section id="p2" class="slide sec-div" aria-label="Slide 9 of 43">
+<span class="seal seal-part" aria-hidden="true">貳</span>
 <p class="kick a-fade" style="--i:0">Part 2 ｜ 第二部分</p>
 <h1 class="dt a-blur" style="--i:1">Low-resource languages</h1>
 <p class="dz a-blur" style="--i:3">低資源語言</p>
@@ -708,6 +730,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <div class="foot"><p class="fl">AI × Indigenous Language Education ｜ AI × 族語教育</p><p class="pg"></p></div>
 </section>
 <section id="p3" class="slide sec-div" aria-label="Slide 14 of 43">
+<span class="seal seal-part" aria-hidden="true">參</span>
 <p class="kick a-fade" style="--i:0">Part 3 ｜ 第三部分</p>
 <h1 class="dt a-blur" style="--i:1">AI: basics and history</h1>
 <p class="dz a-blur" style="--i:3">AI 的基礎與歷史</p>
@@ -897,6 +920,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <div class="foot"><p class="fl">AI × Indigenous Language Education ｜ AI × 族語教育</p><p class="pg"></p></div>
 </section>
 <section id="p4" class="slide sec-div" aria-label="Slide 28 of 43">
+<span class="seal seal-part" aria-hidden="true">肆</span>
 <p class="kick a-fade" style="--i:0">Part 4 ｜ 第四部分</p>
 <h1 class="dt a-blur" style="--i:1">Applications: three cases</h1>
 <p class="dz a-blur" style="--i:3">應用：三個社群實例</p>
@@ -1018,6 +1042,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <div class="foot"><p class="fl">AI × Indigenous Language Education ｜ AI × 族語教育</p><p class="pg"></p></div>
 </section>
 <section id="p5" class="slide sec-div" aria-label="Slide 34 of 43">
+<span class="seal seal-part" aria-hidden="true">伍</span>
 <p class="kick a-fade" style="--i:0">Part 5 ｜ 第五部分</p>
 <h1 class="dt a-blur" style="--i:1">Tools and your role</h1>
 <p class="dz a-blur" style="--i:3">工具與你的角色</p>
@@ -1212,6 +1237,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <div class="foot"><p class="fl">AI × Indigenous Language Education ｜ AI × 族語教育</p><p class="pg"></p></div>
 </section>
 <section id="thanks" class="slide sec-div" aria-label="Slide 43 of 43">
+<span class="seal seal-part" aria-hidden="true">謝</span>
 <p class="kick a-fade" style="--i:0">Thank you ｜ 謝謝大家</p>
 <h1 class="dt a-blur" style="--i:1">Mhuway su balay!</h1>
 <p class="dz a-blur" style="--i:3">謝謝大家！ Thank you!</p>
@@ -1253,7 +1279,7 @@ html.nb,html.nb body{background:#E6DCC6}
 <span id="pos"></span>
 <button id="b-next" type="button" aria-label="Next">▶</button>
 </div>
-<div id="fontload" aria-hidden="true">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 。一下不了互交個傳億元入冠出前力動化區參反句各合向和問單器回因塊多太它寫寬層差很徑意捷換播數是有案檻權正沒注深為牠物疑直相確碼示神答算簡累經網編總翻自藏號複規解詞誤譯讀路輸述運過那重門隱隻雜類饋馬，｜</div>
+<div id="fontload" aria-hidden="true">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 一二三四五壹貳參肆伍謝宮川。一下不了互交個傳億元入冠出前力動化區參反句各合向和問單器回因塊多太它寫寬層差很徑意捷換播數是有案檻權正沒注深為牠物疑直相確碼示神答算簡累經網編總翻自藏號複規解詞誤譯讀路輸述運過那重門隱隻雜類饋馬，｜</div>
 <div id="notes" aria-live="polite"></div>
 <div id="help" role="dialog" aria-label="Keys"><div>
 <h2>Keys ｜ 操作</h2>
@@ -1566,6 +1592,16 @@ function rng(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.im
 function rpath(g, pts, o) {
   o = o || {}; const p = o.p === undefined ? 1 : o.p; if (p <= 0 || pts.length < 2) return;
   const amp = o.amp === undefined ? 2.2 : o.amp, n = pts.length - 1, end = n * Math.min(1, p), sd = o.seed || 1;
+  if (o.brush) {
+    let bx = 0, by = 0; g.strokeStyle = o.col || INK; const al = o.a === undefined ? 1 : o.a;
+    for (let i = 0; i <= Math.ceil(end); i++) {
+      const f = Math.min(i, end), i0 = Math.min(n, Math.floor(f)), i1 = Math.min(n, i0 + 1), fr = f - i0, u = f / n;
+      const x = lerp(pts[i0][0], pts[i1][0], fr) + jit(sd, i * 2) * amp * .6, y = lerp(pts[i0][1], pts[i1][1], fr) + jit(sd, i * 2 + 1) * amp * .6;
+      if (i) { g.lineWidth = Math.max(1.4, (o.w || 6) * (.45 + 1.05 * Math.pow(Math.sin(Math.PI * Math.min(1, u * 1.1 + .07)), .7)) * (1 - .55 * u * u)); g.globalAlpha = al * (u > .72 && hsh(sd * 1.7 + i * 3.7) < .3 ? .3 : 1); g.beginPath(); g.moveTo(bx, by); g.lineTo(x, y); g.stroke(); }
+      bx = x; by = y;
+    }
+    g.globalAlpha = 1; return;
+  }
   for (let pass = 0; pass < (o.single ? 1 : 2); pass++) {
     g.beginPath(); let lx = 0, ly = 0;
     for (let i = 0; i <= Math.ceil(end); i++) {
@@ -1581,7 +1617,7 @@ function rpath(g, pts, o) {
 function rline(g, x1, y1, x2, y2, o) { const n = Math.max(2, Math.round(Math.hypot(x2 - x1, y2 - y1) / 44)), pts = []; for (let i = 0; i <= n; i++) pts.push([lerp(x1, x2, i / n), lerp(y1, y2, i / n)]); rpath(g, pts, o); }
 function qpts(x1, y1, cx, cy, x2, y2, n) { const pts = []; n = n || 16; for (let i = 0; i <= n; i++) { const t = i / n, k = 1 - t; pts.push([k * k * x1 + 2 * k * t * cx + t * t * x2, k * k * y1 + 2 * k * t * cy + t * t * y2]); } return pts; }
 function rcurve(g, x1, y1, cx, cy, x2, y2, o) { const pts = qpts(x1, y1, cx, cy, x2, y2); rpath(g, pts, o); return pts; }
-function rcirc(g, cx, cy, rx, ry, o) { const n = Math.max(12, Math.round((rx + ry) * .2)), pts = [], a0 = (o && o.a0) || -1.9; for (let i = 0; i <= Math.round(n * 1.07); i++) { const an = a0 + i / n * TAU; pts.push([cx + Math.cos(an) * rx, cy + Math.sin(an) * ry]); } rpath(g, pts, o); }
+function rcirc(g, cx, cy, rx, ry, o) { const n = Math.max(o && o.brush ? 28 : 12, Math.round((rx + ry) * (o && o.brush ? .34 : .2))), pts = [], a0 = (o && o.a0) || -1.9; for (let i = 0; i <= Math.round(n * 1.07); i++) { const an = a0 + i / n * TAU; pts.push([cx + Math.cos(an) * rx, cy + Math.sin(an) * ry]); } rpath(g, pts, o); }
 function rbox(g, x, y, w, h, o) { o = o || {}; const p = o.p === undefined ? 1 : o.p, s = o.seed || 1, k = i => Object.assign({}, o, { p: seg(p, i / 4, (i + 1) / 4), seed: s + i * 3 }); rline(g, x - 5, y, x + w + 6, y, k(0)); rline(g, x + w, y - 5, x + w, y + h + 6, k(1)); rline(g, x + w + 5, y + h, x - 6, y + h, k(2)); rline(g, x, y + h + 5, x, y - 6, k(3)); }
 function rarrow(g, x1, y1, x2, y2, o) { o = o || {}; rline(g, x1, y1, x2, y2, o); if ((o.p === undefined ? 1 : o.p) > .92) { const an = Math.atan2(y2 - y1, x2 - x1), h = o.head || 24, k = d => Object.assign({}, o, { p: 1, seed: (o.seed || 1) + d }); rline(g, x2, y2, x2 - Math.cos(an - .5) * h, y2 - Math.sin(an - .5) * h, k(7)); rline(g, x2, y2, x2 - Math.cos(an + .5) * h, y2 - Math.sin(an + .5) * h, k(8)); } }
 /* flat colour, printed a little off the outline */
@@ -1637,7 +1673,7 @@ SC.neuron = {
       wt(g, 'total 總和 ' + sum.toFixed(2), E[0][0], E[0][1] + 262, 38, INK, 'center', 0, sh);
       const vd = smooth(seg(u, 2700, 3100)) * (1 - smooth(seg(u, P - 700, P - 400)));
       if (vd > 0) {
-        const c = fire ? GRN : GRY, bx = 1620, by = 215; wash(g, bx, by, 200, 78, WHT, .96 * vd, 7); rcirc(g, bx, by, 200, 78, { seed: 120, w: 4.5, col: c, p: vd });
+        const c = fire ? GRN : GRY, bx = 1620, by = 215; wash(g, bx, by, 200, 78, WHT, .96 * vd, 7); rcirc(g, bx, by, 200, 78, { seed: 120, w: 8, brush: true, col: c, p: vd });
         wt(g, fire ? 'Question!' : 'Not a question', bx, by - 16, fire ? 58 : 44, c, 'center', -.02, vd); wt(g, fire ? '是問句' : '不是問句', bx, by + 34, 38, c, 'center', 0, vd);
         if (fire) for (let k = 0; k < 7; k++) { const an = -2.6 + k * .35, r1 = 215 + 10 * Math.sin(t * .01 + k); rline(g, bx + Math.cos(an) * r1, by + Math.sin(an) * r1 * .5, bx + Math.cos(an) * (r1 + 30), by + Math.sin(an) * (r1 + 30) * .5, { seed: 130 + k, w: 3.5, col: GRN, a: vd, single: true }); }
       }
@@ -1698,7 +1734,7 @@ SC.layers = {
     wt(g, 'simple 簡單', 790, 716, 40, BLU, 'center', -.03, D(2, 1500, 2000)); rarrow(g, 910, 716, 1050, 716, { seed: 602, w: 3.5, col: BLU, p: D(2, 1800, 2400) }); wt(g, 'complex 複雜', 1175, 716, 40, BLU, 'center', .02, D(2, 2200, 2700));
     wt(g, 'output 輸出層', 1560, 138, 46, GRN, 'center', .02, D(3, 300, 800));
     inkOut(g, EXP[u > 3200 ? n : (n + 3) % 4], D(3, 500, 1000), u > 3200 ? smooth(seg(u, 3200, 3700)) : 1);
-    if (st >= 4) { rcirc(g, 980, 392, 330, 322, { seed: 610, w: 6, col: RED, p: D(4, 100, 1300) }); wt(g, 'deep 深 = many layers 很多層', 1300, 52, 44, RED, 'left', -.03, D(4, 900, 1500)); }
+    if (st >= 4) { rcirc(g, 980, 392, 330, 322, { seed: 610, w: 11, brush: true, col: RED, p: D(4, 100, 1300) }); wt(g, 'deep 深 = many layers 很多層', 1300, 52, 44, RED, 'left', -.03, D(4, 900, 1500)); }
   }
 };
 
@@ -1719,7 +1755,7 @@ SC.learning = {
     wt(g, '“' + ex.s + '”', 370, 664, 34, GRY, 'center', 0, 1 - smooth(seg(u, .93, 1)));
     inkOut(g, pq, seg(t, 1400, 2000) * (st >= 1 ? smooth(seg(u, .4, .47)) : 1), 1);
     if (st >= 2) {
-      const p = D(2, 0, 700), nd = NETW.nodes[3][good]; rcirc(g, nd.x, nd.y, 52, 52, { seed: 700, w: 5, col: GRN, p }); wt(g, '✓', nd.x - 6, nd.y - 78, 62, GRN, 'center', 0, p);
+      const p = D(2, 0, 700), nd = NETW.nodes[3][good]; rcirc(g, nd.x, nd.y, 52, 52, { seed: 700, w: 8, brush: true, col: GRN, p }); wt(g, '✓', nd.x - 6, nd.y - 78, 62, GRN, 'center', 0, p);
       wt(g, 'right answer 正確答案', nd.x - 60, nd.y + (good ? 86 : -128), 36, GRN, 'center', -.02, D(2, 400, 900));
       wt(g, 'error 誤差', 1400, 660, 44, RED, 'left', -.02, D(2, 700, 1200)); washRect(g, 1600, 642, 240 * e / .9, 34, RED, .88 * D(2, 900, 1400) * smooth(seg(u, .46, .56))); rbox(g, 1600, 642, 240, 34, { seed: 710, w: 3, p: D(2, 700, 1400) });
     }
@@ -1774,7 +1810,7 @@ SC.flow = {
       const C4 = [['strength', .62], ['pride', .21], ['wisdom', .11], ['water', .03]], grow = smooth(seg(u4, 300, 1300)) * (1 - smooth(seg(u4, 6900, 7400))), p = D(4, 0, 600);
       rarrow(g, 960, 490, 960, 512, { seed: 850, w: 4, p, head: 14 });
       C4.forEach((c, k) => { const y = 548 + k * 48; wt(g, c[0], 640, y, 42, k ? INK : GRN, 'right', 0, p); washRect(g, 664, y - 15, Math.max(4, 620 * c[1] * grow), 30, k ? GRY : GRN, .9 * p); wt(g, Math.round(c[1] * 100 * grow) + '%', 664 + 620 * c[1] * grow + 16, y + 2, 40, k ? GRY : GRN, 'left', 0, p); });
-      if (u4 > 2300 && u4 < 6900) rcirc(g, 550, 548, 112, 32, { seed: 860, w: 4, col: RED, p: seg(u4, 2300, 3000) });
+      if (u4 > 2300 && u4 < 6900) rcirc(g, 550, 548, 112, 32, { seed: 860, w: 7, brush: true, col: RED, p: seg(u4, 2300, 3000) });
       const fl = seg(u4, 3400, 4300); if (fl > 0 && fl < 1) { const e = smooth(fl); wt(g, 'strength', lerp(560, cx[9], e), lerp(548, y0, e) - Math.sin(e * Math.PI) * 90, 50, GRN, 'center', -.2 * Math.sin(e * Math.PI)); }
     }
   }
@@ -1792,7 +1828,7 @@ SC.attention = {
     const wv = WA.map((p, i) => lerp(p, WB[i], m)), top = m < .5 ? 1 : 5;
     if (st >= 1) Wd.forEach((_, i) => {
       if (i === F) return; const p = D(1, i * 90, i * 90 + 750), d = Math.abs(cx[i] - cx[F]), hh = Math.min(300, 60 + d * .4), hot = i === top;
-      const pts = rcurve(g, cx[F], y - 46, (cx[i] + cx[F]) / 2, y - 46 - hh * 2 * .62, cx[i], y - 46, { seed: 900 + i, w: lerp(3, 2.5 + 30 * wv[i], a2), col: hot && a2 > .4 ? RED : INK, a: lerp(.55, .22 + .78 * Math.sqrt(wv[i] / .58), a2) * (1 - .4 * a4), p, single: !hot });
+      const pts = rcurve(g, cx[F], y - 46, (cx[i] + cx[F]) / 2, y - 46 - hh * 2 * .62, cx[i], y - 46, { seed: 900 + i, w: lerp(3, 2.5 + 30 * wv[i], a2), col: hot && a2 > .4 ? RED : INK, a: lerp(.55, .22 + .78 * Math.sqrt(wv[i] / .58), a2) * (1 - .4 * a4), p, single: !hot, brush: hot && a2 > .4 });
       if (p >= 1) { const f = 1 - ((t * .00045 + i * .171) % 1), k = Math.min(15, Math.floor(f * 16)); drop(g, pts[k][0], pts[k][1], lerp(5, 4 + 12 * wv[i], a2), hot && a2 > .4 ? RED : INK, .8 * Math.sin(f * Math.PI)); }
     });
     if (st >= 4) {
@@ -1802,11 +1838,11 @@ SC.attention = {
     Wd.forEach((s, i) => {
       const p = seg(t, 100 + i * 70, 500 + i * 70);
       if (i === top && a2 > 0) washRect(g, cx[i] - ww[i] / 2 - 10, y - 4, ww[i] + 16, 34, YEL, .85 * a2 * (m < .5 ? 1 - m * 2 : m * 2 - 1));
-      if (i === 10) { wt(g, 'tired', cx[i], y, 60, INK, 'center', 0, p); if (m > 0) { rline(g, cx[i] - ww[i] / 2 - 8, y + 6, cx[i] + ww[i] / 2 + 8, y - 6, { seed: 960, w: 6, col: RED, p: m }); wt(g, 'wide', cx[i] + 4, y - 66, 58, BLU, 'center', -.07, m); } }
+      if (i === 10) { wt(g, 'tired', cx[i], y, 60, INK, 'center', 0, p); if (m > 0) { rline(g, cx[i] - ww[i] / 2 - 8, y + 6, cx[i] + ww[i] / 2 + 8, y - 6, { seed: 960, w: 9, brush: true, col: RED, p: m }); wt(g, 'wide', cx[i] + 4, y - 66, 58, BLU, 'center', -.07, m); } }
       else wt(g, s, cx[i], y, 60, i === F ? RED : INK, 'center', 0, p);
       if (wv[i] >= .07 && i !== F) wt(g, Math.round(wv[i] * 100) + '%', cx[i], y + 62, 40, RED, 'center', -.03, a2 * (1 - a4));
     });
-    rcirc(g, cx[F], y - 2, ww[F] / 2 + 26, 44, { seed: 970, w: 5, col: RED, p: seg(t, 900, 1700) });
+    rcirc(g, cx[F], y - 2, ww[F] / 2 + 26, 44, { seed: 970, w: 8, brush: true, col: RED, p: seg(t, 900, 1700) });
     if (st < 1) wt(g, '?', cx[F] + 4, y - 96 + Math.sin(t * .005) * 6, 80, RED, 'center', .1, seg(t, 1500, 2000));
     if (st >= 2) {
       const yz = 590, pre = '那隻動物沒有過馬路，因為'; g.font = `700 52px ${HAND}`; const wp = g.measureText(pre).width, wsf = g.measureText('太累了。').width, x0 = (1920 - wp - 84 - wsf) / 2, sx = x0 + wp + 12;
@@ -1846,7 +1882,7 @@ SC.block = {
       wt(g, 'think alone 各自運算', 1232, 606, 32, INK, 'center', 0, D(2, 900, 1400));
     } else wt(g, '?', 1232, 400, 110, GRY, 'center', 0, .35 * seg(t, 1600, 2100));
     /* shortcuts */
-    if (st >= 3) [[446, 950, 698], [982, 1476, 1229]].forEach((s, k) => { const p = D(3, k * 400, k * 400 + 900), pts = qpts(s[0], 652, s[2], 760, s[1], 652, 14); rpath(g, pts, { seed: 1200 + k, w: 5, col: BLU, p }); if (p > .95) { rline(g, s[1], 652, s[1] - 26, 660, { seed: 1210 + k, w: 5, col: BLU }); rline(g, s[1], 652, s[1] - 8, 678, { seed: 1212 + k, w: 5, col: BLU }); } wt(g, k ? '+ normalise 正規化' : 'shortcut 捷徑', s[2], 728, 34, BLU, 'center', 0, D(3, k * 400 + 600, k * 400 + 1100)); });
+    if (st >= 3) [[446, 950, 698], [982, 1476, 1229]].forEach((s, k) => { const p = D(3, k * 400, k * 400 + 900), pts = qpts(s[0], 652, s[2], 760, s[1], 652, 14); rpath(g, pts, { seed: 1200 + k, w: 9, brush: true, col: BLU, p }); if (p > .95) { rline(g, s[1], 652, s[1] - 26, 660, { seed: 1210 + k, w: 5, col: BLU }); rline(g, s[1], 652, s[1] - 8, 678, { seed: 1212 + k, w: 5, col: BLU }); } wt(g, k ? '+ normalise 正規化' : 'shortcut 捷徑', s[2], 728, 34, BLU, 'center', 0, D(3, k * 400 + 600, k * 400 + 1100)); });
     /* out */
     rarrow(g, 1512, 400, 1600, 400, { seed: 1300, w: 4, p: seg(t, 1500, 2000), head: 18 });
     [.62, .21, .11].forEach((p, k) => { const al = seg(t, 1800 + k * 120, 2200 + k * 120); washRect(g, 1622, 356 + k * 36, 150 * p / .62 * (.92 + .08 * Math.sin(t * .003 + k)), 22, k ? GRY : GRN, .9 * al); }); wt(g, 'next token 下一個詞元', 1700, 316, 30, GRY, 'center', 0, seg(t, 2000, 2500));
@@ -1857,7 +1893,7 @@ SC.block = {
       const bx = (x, c, a, b, d, p) => { washRect(g, x, 250, 380, 230, WHT, .97 * p); rbox(g, x, 250, 380, 230, { seed: 1400 + x, w: 6, col: c, p }); wt(g, a, x + 190, 318, 62, c, 'center', -.01, p); wt(g, b, x + 190, 384, 46, c, 'center', 0, p); wt(g, d, x + 190, 440, 38, INK, 'center', 0, p); };
       bx(520, BLU, 'Encoder', '編碼器', 'reads 讀', D(5, 300, 1100)); bx(1020, RED, 'Decoder', '解碼器', 'writes 寫', D(5, 700, 1500)); rarrow(g, 912, 365, 1008, 365, { seed: 1420, w: 5, p: D(5, 1300, 1700) });
       wt(g, '2017: both, for translation 翻譯', 960, 556, 44, INK, 'center', -.01, D(5, 1500, 2100));
-      rcirc(g, 1210, 365, 232, 150, { seed: 1430, w: 6, col: RED, p: D(5, 2300, 3200) }); wt(g, 'ChatGPT: decoder only', 1230, 178, 50, RED, 'center', -.03, D(5, 2900, 3500)); wt(g, 'BERT: encoder only', 700, 196, 36, BLU, 'center', .02, D(5, 3300, 3900));
+      rcirc(g, 1210, 365, 232, 150, { seed: 1430, w: 11, brush: true, col: RED, p: D(5, 2300, 3200) }); wt(g, 'ChatGPT: decoder only', 1230, 178, 50, RED, 'center', -.03, D(5, 2900, 3500)); wt(g, 'BERT: encoder only', 700, 196, 36, BLU, 'center', .02, D(5, 3300, 3900));
     }
   }
 };
@@ -1996,7 +2032,7 @@ function split(el, cls) {
           if (/^\s+$/.test(tok)) { fr.appendChild(document.createTextNode(' ')); return; }
           const w = document.createElement('span'); w.className = 'w';
           Array.from(tok).forEach(chr => {
-            const s = document.createElement('span'); s.className = cls; s.textContent = chr; s.style.setProperty('--c', n++);
+            const s = document.createElement('span'); s.className = cls + (/[\u3400-\u9FFF\uF900-\uFAFF]/.test(chr) ? ' cjk' : ''); s.textContent = chr; s.style.setProperty('--c', n++);
             if (cls === 'ch') { s.style.setProperty('--rx', Math.round(rnd(-700, 700)) + 'px'); s.style.setProperty('--ry', Math.round(rnd(-500, 500)) + 'px'); s.style.setProperty('--rr', Math.round(rnd(-160, 160)) + 'deg'); }
             w.appendChild(s);
           });
@@ -2175,7 +2211,7 @@ function arrive(s, back) {
   scene = SCENES[id] || null; sceneT0 = performance.now(); if (!scene) sceneA = 0;
   if (c.kind === 'div') {
     play(s); beam(); sfx.chime();
-    setForm(F.text(c.num, 1550, 700, 600, 560), .9);
+    setForm(NB ? F.text('一二三四五'[+c.num - 1], 1550, 700, 560, 600, "'LXGW WenKai TC','Noto Serif TC',serif", 700) : F.text(c.num, 1550, 700, 600, 560), .9);
     if (id === 'p4' || id === 'p3') { scene = null; }
     later(() => { const [f, fr] = makeForm(c.form); setForm(f, fr); sfx.form(); scene = SCENES[id] || null; sceneT0 = performance.now(); }, fxOn ? 2000 : 0);
   } else if (c.kind === 'end') {
@@ -2362,7 +2398,7 @@ const start = () => {
   else boot();
 };
 let started = false; const once = () => { if (!started) { started = true; start(); } };
-try { Promise.all([document.fonts.load(`700 80px 'Space Grotesk'`), document.fonts.load(`900 80px 'Noto Sans TC'`, '族語謝大家')]).then(once, once); } catch (e) { once(); }
+try { Promise.all([document.fonts.load(`700 80px 'LXGW WenKai TC'`, '一二三四五壹貳參肆伍謝宮川'), document.fonts.load(`700 80px 'Space Grotesk'`), document.fonts.load(`900 80px 'Noto Sans TC'`, '族語謝大家')]).then(once, once); } catch (e) { once(); }
 setTimeout(once, 1800);
 window.__deck = { dbg: () => { let nan = 0, on = 0, far = 0; for (let i = 0; i < N; i++) { if (!(px[i] === px[i]) || !(py[i] === py[i])) nan++; if (used[i]) { on++; if (Math.hypot(tx[i] - px[i], ty[i] - py[i]) > 40) far++; } } return { N, q, scale, gA: +gA.toFixed(2), warp: +warp.toFixed(2), nan, used: on, far, frames, bgw: bg.width, form: !!form }; }, go, next, prev, get cur() { return cur; }, get busy() { return busy; }, get seq() { return !!seq; }, slides, stepsOf, get step() { return stepIdx; } };
 })();
