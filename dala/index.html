@@ -635,6 +635,100 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 .nb .dcap .e{font-family:'Kalam','Klee One',sans-serif;font-weight:700;font-size:29px}
 .nb .dcap .z{font-family:'Klee One',serif;font-weight:600;color:#FFE2A8}
 
+/* ===== animated look: sketch scenes on a dark blueprint with neon ink (html:not(.nb)) ===== */
+html:not(.nb) .slide.ink{color:#ECF1FF;background:
+  radial-gradient(ellipse at 50% 38%,rgba(70,110,255,.20),rgba(70,110,255,0) 58%),
+  radial-gradient(ellipse at 50% 120%,rgba(54,242,174,.10),rgba(54,242,174,0) 55%),
+  linear-gradient(rgba(140,175,255,.065) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg,rgba(140,175,255,.065) 1px,transparent 1px) 0 0/48px 48px,
+  rgba(6,9,22,.86)}
+html:not(.nb) .ink canvas.viz{filter:drop-shadow(0 0 3px rgba(150,190,255,.55)) drop-shadow(0 0 14px rgba(90,140,255,.28))}
+html:not(.nb).calm .ink canvas.viz{filter:none}
+html:not(.nb) .ink .tag{background:rgba(255,212,71,.10);color:#FFD447;border:1.5px solid rgba(255,212,71,.55);box-shadow:0 0 22px rgba(255,212,71,.22),inset 0 0 12px rgba(255,212,71,.12);clip-path:none;border-radius:9px;transform:none;text-shadow:0 0 10px rgba(255,212,71,.55)}
+html:not(.nb) .ink .credit{color:rgba(236,241,255,.55)}
+html:not(.nb) .ink .cap-e{color:#F6F8FF;text-shadow:0 0 22px rgba(120,170,255,.35)}
+html:not(.nb) .ink .cap-z{color:#8FD6FF;text-shadow:0 0 16px rgba(95,187,255,.35)}
+html:not(.nb) .ink mark{background:linear-gradient(transparent 58%,rgba(255,212,71,.42) 58%,rgba(255,212,71,.42) 92%,transparent 92%);text-shadow:0 0 14px rgba(255,212,71,.55)}
+html:not(.nb) .ink .cap-z mark{background:linear-gradient(transparent 58%,rgba(255,92,124,.35) 58%,rgba(255,92,124,.35) 92%,transparent 92%)}
+html:not(.nb) .stage.blueprint #stepdots i{background:rgba(236,241,255,.22)}
+html:not(.nb) .stage.blueprint #stepdots i.on{background:#FFD447;box-shadow:0 0 10px #FFD447}
+
+/* ===== comparison table ===== */
+.cmp{margin-top:26px;display:flex;flex-direction:column;gap:7px}
+.cr{display:grid;grid-template-columns:160px 200px 300px 350px 270px 220px;gap:0 18px;align-items:center;min-height:62px;padding:9px 18px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07)}
+.cr p{margin:0;font-size:20px;line-height:1.25;color:#D6DCEA}
+.cr p b{font:600 25px 'Space Grotesk',sans-serif;color:#F3EFE6}
+.cr p s{display:block;text-decoration:none;font-size:17px;color:#8E9AB8;margin-top:1px}
+.cr.ch{background:none;border:none;padding-top:0;padding-bottom:4px}
+.cr.ch p{font:600 19px/1.25 'Space Grotesk',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--acc)}
+.cr.ch p i{display:block;font:500 18px 'Noto Sans JP',sans-serif;letter-spacing:0;text-transform:none;color:#8E9AB8;font-style:normal;margin-top:2px}
+.cr.cme{background:rgba(63,224,197,.10);border-color:rgba(63,224,197,.55);box-shadow:0 0 28px rgba(63,224,197,.18)}
+.cr.cme p b{color:#3FE0C5}
+.cr .kc{position:relative;transition:color .4s}
+.cr .kc::before{content:'';position:absolute;left:-10px;right:-10px;top:-10px;bottom:-10px;border-radius:10px;background:rgba(255,200,87,0);transition:background .45s}
+.slide[data-step="1"] .cr .kc{color:#FFE7A8}
+.slide[data-step="1"] .cr .kc::before{background:rgba(255,200,87,.13)}
+.slide[data-step="1"] .cr.ch .kc{color:#FFC857}
+.slide[data-step="1"] .cr.cme .kc{color:#7DF5DE}
+.slide[data-step="1"] .cr.cme .kc::before{background:rgba(63,224,197,.2);box-shadow:0 0 0 2px rgba(63,224,197,.7)}
+#tools .src{margin-top:12px;font-size:17px}
+.nb .cr{background:#FFFDF6;border:2px solid rgba(34,30,51,.75);border-radius:16px 22px 14px 20px/20px 14px 22px 16px;box-shadow:4px 4px 0 rgba(34,30,51,.1)}
+.nb .cr p{color:#221E33}.nb .cr p b{color:#221E33;font-family:'Kalam','Klee One',sans-serif;font-weight:700}.nb .cr p s{color:#6E6A80}
+.nb .cr.ch{background:none;border:none;box-shadow:none}.nb .cr.ch p i{color:#6E6A80}
+.nb .cr.cme{background:#E3F4EF;border-color:#12897B;box-shadow:5px 5px 0 rgba(18,137,123,.45)}.nb .cr.cme p b{color:#0E6E63}
+.nb .slide[data-step="1"] .cr .kc{color:#221E33}.nb .slide[data-step="1"] .cr .kc::before{background:rgba(242,178,51,.3)}
+.nb .slide[data-step="1"] .cr.ch .kc{color:#C48A0C}.nb .slide[data-step="1"] .cr.cme .kc{color:#0E6E63}
+.nb .slide[data-step="1"] .cr.cme .kc::before{background:rgba(18,137,123,.18);box-shadow:0 0 0 2px #12897B}
+
+/* ===== SIA roadmap on the four method slides ===== */
+.ink .road{position:absolute;right:40px;top:16px;z-index:2;display:flex;gap:10px;margin:0;padding:0;list-style:none}
+.ink .road li{display:flex;align-items:center;gap:8px;padding:6px 16px 5px 8px;border-radius:30px;font:700 22px/1 'Kalam','Klee One',cursive;color:rgba(34,30,51,.45);border:2px solid rgba(34,30,51,.18);background:rgba(255,253,246,.6)}
+.ink .road li b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font:700 17px 'Space Grotesk',sans-serif;background:rgba(34,30,51,.12);color:rgba(34,30,51,.6)}
+.ink .road li i{font:600 17px 'Klee One',serif;font-style:normal;opacity:.85}
+.ink .road li.done{color:rgba(18,137,123,.85);border-color:rgba(18,137,123,.45)}
+.ink .road li.done b{background:#12897B;color:#FFFDF6}
+.ink .road li.on{color:#221E33;border-color:#221E33;background:#F2B233;box-shadow:3px 3px 0 rgba(34,30,51,.18)}
+.ink .road li.on b{background:#221E33;color:#F2B233}
+.slide.play .road li.on{animation:roadpop .6s cubic-bezier(.3,1.6,.5,1) .25s both}
+@keyframes roadpop{from{transform:scale(.6);opacity:0}}
+html:not(.nb) .ink .road li{color:rgba(236,241,255,.42);border-color:rgba(140,175,255,.25);background:rgba(10,16,36,.6)}
+html:not(.nb) .ink .road li b{background:rgba(140,175,255,.16);color:rgba(236,241,255,.6)}
+html:not(.nb) .ink .road li.done{color:#36F2AE;border-color:rgba(54,242,174,.5);box-shadow:0 0 12px rgba(54,242,174,.2)}
+html:not(.nb) .ink .road li.done b{background:#36F2AE;color:#06101C}
+html:not(.nb) .ink .road li.on{color:#06101C;background:#FFD447;border-color:#FFD447;box-shadow:0 0 24px rgba(255,212,71,.6)}
+html:not(.nb) .ink .road li.on b{background:#06101C;color:#FFD447}
+
+/* ===== the four steps on the Part 2 divider ===== */
+.sia4{display:flex;gap:46px;margin:54px 0 0;padding:0;list-style:none;position:relative;z-index:2}
+.sia4 li{position:relative;width:236px;padding:18px 20px 16px;border-radius:18px;background:rgba(14,20,40,.72);border:1.5px solid rgba(159,180,255,.45);font:600 28px/1.15 'Space Grotesk',sans-serif;color:#F3EFE6;box-shadow:0 0 26px rgba(120,150,255,.18)}
+.sia4 li b{display:block;font:700 22px 'Space Grotesk',sans-serif;color:var(--acc);margin-bottom:6px}
+.sia4 li i{display:block;font:500 22px 'Noto Sans JP',sans-serif;font-style:normal;color:#AFC0E6;margin-top:6px}
+.sia4 li+li::before{content:'→';position:absolute;left:-38px;top:50%;transform:translateY(-50%);font:600 30px 'Space Grotesk',sans-serif;color:var(--acc)}
+.slide.play .sia4 li{animation:siain .7s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:calc(var(--k) * 260ms + 1500ms)}
+.sia4 li:nth-child(1){--k:0}.sia4 li:nth-child(2){--k:1}.sia4 li:nth-child(3){--k:2}.sia4 li:nth-child(4){--k:3}
+@keyframes siain{from{opacity:0;transform:translateY(26px) scale(.92)}}
+.calm .slide.play .sia4 li{animation:none}
+.nb .sia4 li{background:#FFFDF6;border:2.5px solid #221E33;border-radius:16px 22px 14px 20px/20px 14px 22px 16px;box-shadow:5px 5px 0 rgba(34,30,51,.13);color:#221E33;font-family:'Kalam','Klee One',sans-serif;font-weight:700}
+.nb .sia4 li i{color:#55506A;font-family:'Klee One',serif;font-weight:600}
+.nb .sia4 li+li::before{color:#E5482D}
+
+/* ===== animated look: cards breathe with light ===== */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+html:not(.nb) .slide.play .card,html:not(.nb) .slide.play .card-hi{position:relative}
+html:not(.nb) .slide.play .card::after,html:not(.nb) .slide.play .card-hi::after{content:'';position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:conic-gradient(from var(--ang),rgba(111,211,255,0) 0deg,rgba(111,211,255,.95) 40deg,rgba(63,224,197,.9) 70deg,rgba(111,211,255,0) 120deg,rgba(111,211,255,0) 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+  animation:cardspin 6s linear infinite}
+html:not(.nb) .slide.play .card:nth-of-type(2n)::after{animation-delay:-3s}
+@keyframes cardspin{to{--ang:360deg}}
+html:not(.nb).calm .slide .card::after,html:not(.nb).calm .slide .card-hi::after{animation:none;opacity:0}
+.nb #p2 .dq{margin-top:24px}
+.nb .sia4{margin-top:26px;gap:40px}
+.nb .sia4 li{width:220px;padding:10px 16px 9px;font-size:25px}
+.nb .sia4 li b{font-size:19px;margin-bottom:2px}
+.nb .sia4 li i{font-size:19px;margin-top:3px}
+.nb .sia4 li+li::before{left:-33px}
+
 </style>
 </head>
 <body>
@@ -643,7 +737,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <canvas id="bg" aria-hidden="true"></canvas>
 <div id="vig" aria-hidden="true"></div>
 <div id="slides">
-<section id="cover" class="slide cover" aria-label="Slide 1 of 21">
+<section id="cover" class="slide cover" aria-label="Slide 1 of 23">
 <span class="vlabel" aria-hidden="true">古池や蛙飛び込む水の音</span>
 <span class="seal seal-name" aria-hidden="true">宮川</span>
 <p class="kick a-fade" style="--i:0">DALA 2026 · The Sound of Water ｜ 中央大学国際シンポジウム</p>
@@ -657,7 +751,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <p class="zh">11 December 2026 · Chuo University, Ichigaya-Tamachi 中央大学 市ヶ谷田町キャンパス</p>
 </div>
 </section>
-<section id="quote" class="slide ink" aria-label="Slide 2 of 21">
+<section id="quote" class="slide ink" aria-label="Slide 2 of 23">
 <canvas class="viz" data-viz="quote" role="img" aria-label="Hand-drawn animation: Du Fu's line 國破山河在 城春草木深 is written at the top, Bashō's quotation 国破れて山河あり 城春にして草青みたり below it. Green threads join identical characters, blue threads join the same word written or read differently, and a red circle marks the changed words 木深 and 青みたり"></canvas>
 <p class="tag">notebook ノート · intertextuality 間テクスト性</p>
 <div class="cap" data-k="0"><p class="cap-e">757: Du Fu writes of a broken state in spring.</p><p class="cap-z">757年、杜甫は春の荒れた都を詠む。</p></div>
@@ -668,7 +762,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <div class="cap" data-k="5"><p class="cap-e">A collation machine must tell these apart — in any script.</p><p class="cap-z">照合の機械は、これらを見分けねばならない。どの文字体系でも。</p></div>
 <i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
 </section>
-<section id="icoma" class="slide" aria-label="Slide 3 of 21">
+<section id="icoma" class="slide" aria-label="Slide 3 of 23">
 <p class="kick a-fade" style="--i:0">What is ICoMa? ｜ ICoMa とは</p>
 <h2 class="t a-blur" style="--i:1">Two texts in; parallels, apparatus and figures out.</h2>
 <p class="tz a-blur" style="--i:2">二つのテクストを入れると、並行箇所・校異・図が出てくる。</p>
@@ -681,11 +775,11 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <div class="fragment" style="margin-top:20px"><p class="keymsg">New in version 3.6 (8 December 2026): SIA, a significance-tested alignment, is now the default.</p><p class="keymsgz">3.6 版（2026 年 12 月 8 日）から、有意性検定つき整列 SIA が標準になりました。</p></div>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="demo1" class="slide demo" aria-label="Slide 4 of 21">
+<section id="demo1" class="slide demo" aria-label="Slide 4 of 23">
 <p class="kick a-fade" style="--i:0">ICoMa in use ① ｜ 使ってみる ①　·　Mark, Sahidic × Bohairic</p>
 <div class="bframe a-rise" style="--i:1"><div class="bbar"><i></i><i></i><i></i><span class="burl">i-co-ma.vercel.app</span><span class="brec">screen recording · ICoMa 3.6.0</span></div><video class="dv" poster="media/icoma-run.jpg" muted playsinline preload="auto" data-cues='[[0, "Open ICoMa — collation needs no AI key", "ICoMa を開く——照合に AI キーは不要"], [3.3, "Load two witnesses: Sahidic and Bohairic Mark", "二つの証本を読み込む：サイード方言とボハイラ方言のマルコ"], [7.8, "Defaults: SIA · E ≤ 0.01 · learning on", "既定値：SIA・E ≤ 0.01・対応語の学習"], [12.9, "Run — computation shown at 3× speed", "実行（計算部分は 3 倍速）"], [17.0, "165 significant passages · 84.5% coverage · 60 correspondences learned", "有意な並行箇所 165・被覆率 84.5%・対応語 60 組を学習"], [25.1, "Alignment flow: one ribbon per passage", "整列フロー：帯一本が並行箇所一つ"], [34.0, "Parallel reader and match gallery", "並行テキスト閲覧とマッチ一覧"]]' aria-label="Screen recording of ICoMa in use"><source src="media/icoma-run.mp4" type='video/mp4; codecs="avc1.640028"'><source src="media/icoma-run.webm" type="video/webm"></video><div class="dcap" aria-live="off"></div></div>
 </section>
-<section id="p1" class="slide sec-div" aria-label="Slide 5 of 21">
+<section id="p1" class="slide sec-div" aria-label="Slide 5 of 23">
 <span class="vlabel" aria-hidden="true">第一部</span>
 <span class="seal seal-part" aria-hidden="true">壱</span>
 <p class="kick a-fade" style="--i:0">Part 1 ｜ 第1部</p>
@@ -693,7 +787,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <p class="dz a-blur" style="--i:3">二つのテクストを比べる</p>
 <p class="dq a-rise" style="--i:5">Windows, measures, thresholds — the classic toolbox, and where it breaks<br>窓・尺度・閾値 ── 古典的な道具と、その限界</p>
 </section>
-<section id="measures" class="slide ink" aria-label="Slide 6 of 21">
+<section id="measures" class="slide ink" aria-label="Slide 6 of 23">
 <canvas class="viz" data-viz="measures" role="img" aria-label="Hand-drawn animation: Mark 2:5 in Sahidic and in Bohairic Coptic, one above the other. A four-word window slides along both lines; edit distance between ϫⲉⲡⲁϣⲏⲣⲉ and ϫⲉⲡⲁϣⲏⲣⲓ is one letter; two circles of words overlap in only two words; a dial set at 60 per cent decides which windows are kept"></canvas>
 <p class="tag">notebook ノート · classic measures 古典的な尺度</p>
 <div class="cap" data-k="0"><p class="cap-e">Two witnesses of one verse: Sahidic and Bohairic, Mark 2:5.</p><p class="cap-z">同じ一節の二つの証本：サイード方言とボハイラ方言のマルコ 2:5。</p></div>
@@ -703,61 +797,66 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <div class="cap" data-k="4"><p class="cap-e">Then a <mark>threshold</mark> decides. But which n? Which threshold?</p><p class="cap-z">そして<mark>閾値</mark>で決める。でも、n はいくつ？閾値は？</p></div>
 <i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
 </section>
-<section id="problem" class="slide sec-accent" aria-label="Slide 7 of 21">
+<section id="problem" class="slide sec-accent" aria-label="Slide 7 of 23">
 <p class="kick a-fade" style="--i:0;color:#FFD9CC">The catch ｜ 落とし穴</p>
 <h1 class="st a-blur" style="--i:1">One setting never fits every corpus.</h1>
 <p class="sz a-blur" style="--i:3">一つの設定が、すべてのコーパスに合うことはない。</p>
 <p class="sq a-rise" style="--i:5">Spelling, dialect and word division change from text to text — and the best window and threshold are known only in hindsight.<br>綴り・方言・分かち書きはテクストごとに違う。最適な窓と閾値は、後になって初めてわかる。</p>
 </section>
-<section id="p2" class="slide sec-div" aria-label="Slide 8 of 21">
+<section id="p2" class="slide sec-div" aria-label="Slide 8 of 23">
 <span class="vlabel" aria-hidden="true">第二部</span>
 <span class="seal seal-part" aria-hidden="true">弐</span>
 <p class="kick a-fade" style="--i:0">Part 2 ｜ 第2部</p>
 <h1 class="dt a-blur" style="--i:1">SIA: copying or chance?</h1>
 <p class="dz a-blur" style="--i:3">SIA：写したのか、偶然か</p>
 <p class="dq a-rise" style="--i:5">Significance-tested, Information-weighted Alignment — named also after Sia, the Egyptian personification of perception<br>有意性検定つき・情報量重みつき整列 ── 名は知覚を神格化したエジプトの神シアにも由来する</p>
+<ol class="sia4 a-rise" style="--i:7"><li><b>1</b>weigh words<i>語に重み</i></li><li><b>2</b>search<i>探索</i></li><li><b>3</b>test against chance<i>偶然と比べる</i></li><li><b>4</b>learn<i>学習</i></li></ol>
 </section>
-<section id="bits" class="slide ink" aria-label="Slide 9 of 21">
+<section id="bits" class="slide ink" aria-label="Slide 9 of 23">
 <canvas class="viz" data-viz="bits" role="img" aria-label="Hand-drawn animation: four Coptic words hang on a beam as stones of different sizes, from ⲁⲩⲱ at 5.3 bits to ϫⲉⲡⲁϣⲏⲣⲉ at 13 bits. Two spellings of 'my son' pass through a funnel and come out as one class. A running total of bits climbs along the verse. Differently divided words are joined into one"></canvas>
-<p class="tag">notebook ノート · SIA 1 / 4 · weighing words 語の重さ</p>
+<p class="tag">notebook ノート · weighing words 語の重さ</p>
+<ol class="road" aria-label="SIA step 1 of 4"><li class="on"><b>1</b>weigh<i>重み</i></li><li class=""><b>2</b>search<i>探索</i></li><li class=""><b>3</b>chance<i>偶然</i></li><li class=""><b>4</b>learn<i>学習</i></li></ol>
 <div class="cap" data-k="0"><p class="cap-e">Every word weighs <mark>bits</mark>: a rare word is strong evidence.</p><p class="cap-z">どの語にも<mark>ビット</mark>の重さがある。稀な語ほど強い証拠になる。</p></div>
 <div class="cap" data-k="1"><p class="cap-e">Spelling variants are <mark>folded</mark> into one class.</p><p class="cap-z">綴りの揺れは一つのクラスに<mark>畳み込む</mark>。</p></div>
 <div class="cap" data-k="2"><p class="cap-e">Each aligned pair <mark>adds or subtracts</mark> bits; gaps cost.</p><p class="cap-z">対応する語の組ごとにビットを<mark>足し引き</mark>する。空白は減点。</p></div>
 <div class="cap" data-k="3"><p class="cap-e">Divided differently? <mark>Bound groups</mark> still align.</p><p class="cap-z">分かち書きが違っても、<mark>結合語群</mark>のまま対応できる。</p></div>
-<div class="cap" data-k="4"><p class="cap-e">The total is a <mark>log-likelihood ratio</mark>: copied vs independent.</p><p class="cap-z">合計は「写した」対「無関係」の<mark>対数尤度比</mark>（ビット）。</p></div>
+<div class="cap" data-k="4"><p class="cap-e">The total says how much likelier <mark>copying</mark> is than chance.</p><p class="cap-z">合計は、偶然より<mark>「写した」</mark>がどれほどありそうか（対数尤度比）。</p></div>
 <i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
 </section>
-<section id="search" class="slide ink" aria-label="Slide 10 of 21">
+<section id="search" class="slide ink" aria-label="Slide 10 of 23">
 <canvas class="viz" data-viz="search" role="img" aria-label="Hand-drawn dot plot with witness alpha along the bottom and beta up the side. Seeds appear as dots for shared rare words, grow into short diagonal strokes, are chained and wrapped in a band, and an alignment is cut where words are missing. Finally the real dot plot of all 165 alignments between Sahidic and Bohairic Mark appears as one diagonal"></canvas>
-<p class="tag">notebook ノート · SIA 2 / 4 · searching 探索</p>
+<p class="tag">notebook ノート · searching 探索</p>
+<ol class="road" aria-label="SIA step 2 of 4"><li class="done"><b>1</b>weigh<i>重み</i></li><li class="on"><b>2</b>search<i>探索</i></li><li class=""><b>3</b>chance<i>偶然</i></li><li class=""><b>4</b>learn<i>学習</i></li></ol>
 <div class="cap" data-k="0"><p class="cap-e">Plot α against β. Each <mark>seed</mark> is a shared rare word.</p><p class="cap-z">α と β を縦横に並べる。<mark>種</mark>は、共有された稀な語。</p></div>
 <div class="cap" data-k="1"><p class="cap-e">Seeds <mark>grow</mark> along the diagonal while the score holds.</p><p class="cap-z">スコアが保たれるあいだ、種は対角線に沿って<mark>伸びる</mark>。</p></div>
-<div class="cap" data-k="2"><p class="cap-e">Neighbours are <mark>chained</mark>; a banded alignment fills the gaps.</p><p class="cap-z">近い断片を<mark>連結</mark>し、帯状の整列で隙間を埋める。</p></div>
+<div class="cap" data-k="2"><p class="cap-e">Pieces are <mark>joined</mark>; gaps are filled word by word.</p><p class="cap-z">近い断片を<mark>つなぎ</mark>、あいだを一語ずつ整列する。</p></div>
 <div class="cap" data-k="3"><p class="cap-e">Four or more missing words? The alignment is <mark>cut</mark> there.</p><p class="cap-z">4 語以上が欠けていれば、そこで整列を<mark>切る</mark>。</p></div>
 <div class="cap" data-k="4"><p class="cap-e">All of Mark: 8,367 × 9,045 words, 165 alignments, in seconds.</p><p class="cap-z">マルコ福音書全体：8,367 × 9,045 語、165 の整列を数秒で。</p></div>
 <i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
 </section>
-<section id="chance" class="slide ink" aria-label="Slide 11 of 21">
+<section id="chance" class="slide ink" aria-label="Slide 11 of 23">
 <canvas class="viz" data-viz="chance" role="img" aria-label="Hand-drawn animation: the words of witness beta are shuffled like cards; the same search on the shuffled text gives a pile of chance scores whose tail is fitted with a curve; the real alignments of Mark lie far to the right, up to 388 bits, beyond the line at E equals 0.01"></canvas>
-<p class="tag">notebook ノート · SIA 3 / 4 · chance 偶然</p>
+<p class="tag">notebook ノート · chance 偶然</p>
+<ol class="road" aria-label="SIA step 3 of 4"><li class="done"><b>1</b>weigh<i>重み</i></li><li class="done"><b>2</b>search<i>探索</i></li><li class="on"><b>3</b>chance<i>偶然</i></li><li class=""><b>4</b>learn<i>学習</i></li></ol>
 <div class="cap" data-k="0"><p class="cap-e">Could it be chance? ICoMa <mark>shuffles</mark> β's words.</p><p class="cap-z">偶然ではないか？ β の語を<mark>シャッフル</mark>する。</p></div>
-<div class="cap" data-k="1"><p class="cap-e">The same search on nonsense gives <mark>chance scores</mark>.</p><p class="cap-z">同じ探索を無意味な文に行えば、<mark>偶然のスコア</mark>が出る。</p></div>
-<div class="cap" data-k="2"><p class="cap-e">Fit their tail: <mark>E</mark> = how many this strong chance would give.</p><p class="cap-z">裾をあてはめる。<mark>E</mark>＝偶然でこの強さが出る期待回数。</p></div>
+<div class="cap" data-k="1"><p class="cap-e">The same search on shuffled text gives <mark>chance scores</mark>.</p><p class="cap-z">同じ探索をシャッフル文に行えば、<mark>偶然のスコア</mark>が出る。</p></div>
+<div class="cap" data-k="2"><p class="cap-e"><mark>E-value</mark>: how often chance alone scores this high.</p><p class="cap-z"><mark>E値</mark>＝偶然だけでこの強さが出る期待回数。</p></div>
 <div class="cap" data-k="3"><p class="cap-e">Mark: E = 0.01 lies at 29 bits; the best passage scores <mark>388</mark>.</p><p class="cap-z">マルコ：E = 0.01 は 29 ビット。最良の箇所は <mark>388</mark> ビット。</p></div>
 <div class="cap" data-k="4"><p class="cap-e">Report only <mark>E ≤ 0.01</mark>. No threshold to guess.</p><p class="cap-z">報告するのは <mark>E ≤ 0.01</mark> だけ。閾値を当て推量しなくてよい。</p></div>
 <i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
 </section>
-<section id="learn" class="slide ink" aria-label="Slide 12 of 21">
+<section id="learn" class="slide ink" aria-label="Slide 12 of 23">
 <canvas class="viz" data-viz="learn" role="img" aria-label="Hand-drawn animation: the Sahidic word ⲁⲩⲱ and the Bohairic word ⲟⲩⲟϩ, both meaning and, are set opposite each other again and again, and a tally counts 270. Other pairs follow: ⲛⲁⲩ and ⲛⲱⲟⲩ, ⲙⲡⲛⲟⲩⲧⲉ and ⲛⲧⲉⲫⲛⲟⲩϯ, ⲛⲧⲉⲩⲛⲟⲩ and ⲥⲁⲧⲟⲧϥ, ⲛⲧϩⲉ and ⲙⲫⲣⲏϯ, ⲁϥⲃⲱⲕ and ⲁϥϣⲉ. They are copied into the kernel and the search runs again; F1 for Mark rises from 0.824 to 0.901"></canvas>
-<p class="tag">notebook ノート · SIA 4 / 4 · learning 学習</p>
+<p class="tag">notebook ノート · learning 学習</p>
+<ol class="road" aria-label="SIA step 4 of 4"><li class="done"><b>1</b>weigh<i>重み</i></li><li class="done"><b>2</b>search<i>探索</i></li><li class="done"><b>3</b>chance<i>偶然</i></li><li class="on"><b>4</b>learn<i>学習</i></li></ol>
 <div class="cap" data-k="0"><p class="cap-e">Sahidic says ⲁⲩⲱ, Bohairic says ⲟⲩⲟϩ — both mean “and”.</p><p class="cap-z">サイード方言は ⲁⲩⲱ、ボハイラ方言は ⲟⲩⲟϩ。どちらも「そして」。</p></div>
 <div class="cap" data-k="1"><p class="cap-e">Significant alignments set them <mark>opposite each other</mark>: 270 times.</p><p class="cap-z">有意な整列は、それらを <mark>270 回</mark>向かい合わせにする。</p></div>
 <div class="cap" data-k="2"><p class="cap-e">Pairs seen often enough become <mark>correspondences</mark>.</p><p class="cap-z">十分に向かい合った組は<mark>対応語</mark>になる。</p></div>
-<div class="cap" data-k="3"><p class="cap-e">Search again, with the new pairs in the kernel.</p><p class="cap-z">新しい組を加えて、もう一度探索する。</p></div>
-<div class="cap" data-k="4"><p class="cap-e">Mark: F1 <mark>0.824 → 0.901</mark>, learned from the two texts themselves.</p><p class="cap-z">マルコ：F1 <mark>0.824 → 0.901</mark>。二つのテクスト自身から学ぶ。</p></div>
+<div class="cap" data-k="3"><p class="cap-e">Search again, now <mark>knowing</mark> these pairs.</p><p class="cap-z">これらの組を<mark>知ったうえで</mark>、もう一度探索する。</p></div>
+<div class="cap" data-k="4"><p class="cap-e">Mark: F1 <mark>0.82 → 0.90</mark>, with no dictionary given.</p><p class="cap-z">マルコ：F1 <mark>0.82 → 0.90</mark>。辞書なしに、二つのテクストだけから学ぶ。</p></div>
 <i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
 </section>
-<section id="results" class="slide" aria-label="Slide 13 of 21">
+<section id="results" class="slide" aria-label="Slide 13 of 23">
 <p class="kick a-fade" style="--i:0">Evaluation ｜ 評価</p>
 <h2 class="t a-blur" style="--i:1">Benchmark: F1 on Coptic and Greek</h2>
 <p class="tz a-blur" style="--i:2">ベンチマーク：コプト語とギリシア語での F1</p>
@@ -784,7 +883,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <p class="src a-fade" style="--i:11;margin-top:18px">Coptic quotations planted at 4 levels of change, Greek at 3, 2 real dialect pairs (Mark, 1 Cor.) · oracle = best measure and setting per set, in hindsight · real pairs seen during development · docs/SIA.md</p>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="p3" class="slide sec-div" aria-label="Slide 14 of 21">
+<section id="p3" class="slide sec-div" aria-label="Slide 14 of 23">
 <span class="vlabel" aria-hidden="true">第三部</span>
 <span class="seal seal-part" aria-hidden="true">参</span>
 <p class="kick a-fade" style="--i:0">Part 3 ｜ 第3部</p>
@@ -792,7 +891,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <p class="dz a-blur" style="--i:3">照合から校訂へ</p>
 <p class="dq a-rise" style="--i:5">Synopsis, apparatus, variant types, TEI — in the forms philologists actually use<br>対観表・校異・異文の類型・TEI ── 文献学者が実際に使う形で</p>
 </section>
-<section id="apparatus" class="slide" aria-label="Slide 15 of 21">
+<section id="apparatus" class="slide" aria-label="Slide 15 of 23">
 <p class="kick a-fade" style="--i:0">Real output ｜ 実際の出力 · Mark 2:5–7</p>
 <h2 class="t a-blur" style="--i:1">Synopsis and negative apparatus</h2>
 <p class="tz a-blur" style="--i:2">対観表と消極的校異（α＝サイード方言を底本に）</p>
@@ -813,11 +912,11 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <div class="fragment" style="margin-top:22px"><p class="keymsg">Every entry is typed; omissions also get a possible cause — homoeoteleuton, haplography, dittography.</p><p class="keymsgz">各項目に類型がつき、脱落には推定原因（目移り・重字脱落・重複誤写）も示される。</p></div>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="demo2" class="slide demo" aria-label="Slide 16 of 21">
+<section id="demo2" class="slide demo" aria-label="Slide 16 of 23">
 <p class="kick a-fade" style="--i:0">ICoMa in use ② ｜ 使ってみる ②　·　reading the result, taking it home</p>
 <div class="bframe a-rise" style="--i:1"><div class="bbar"><i></i><i></i><i></i><span class="burl">i-co-ma.vercel.app</span><span class="brec">screen recording · ICoMa 3.6.0</span></div><video class="dv" poster="media/icoma-read.jpg" muted playsinline preload="auto" data-cues='[[0, "Filter for ϫⲉⲡⲁϣⲏⲣⲉ, “my son”", "ϫⲉⲡⲁϣⲏⲣⲉ「わが子よ」で絞り込む"], [5.4, "Mark 2:5–7 · E = 3.3 × 10⁻⁸³", "マルコ 2:5–7・E = 3.3 × 10⁻⁸³"], [12.4, "Synopsis → negative apparatus, every entry typed", "対観表 → 消極的校異（全項目に類型）"], [18.0, "Figures from the same run", "同じ実行から描かれる図"], [32.9, "Findings: order, transpositions, unique material", "所見：順序・転置・固有部分"], [37.4, "Export: reports, data, TEI P5, one research package", "書き出し：報告書・データ・TEI P5・研究パッケージ"]]' aria-label="Screen recording of ICoMa in use"><source src="media/icoma-read.mp4" type='video/mp4; codecs="avc1.640028"'><source src="media/icoma-read.webm" type="video/webm"></video><div class="dcap" aria-live="off"></div></div>
 </section>
-<section id="vedic" class="slide" aria-label="Slide 17 of 21">
+<section id="vedic" class="slide" aria-label="Slide 17 of 23">
 <p class="kick a-fade" style="--i:0">Case study ｜ 事例 · Kṛṣṇa Yajurveda</p>
 <h2 class="t a-blur" style="--i:1">Two ritual sections, two histories</h2>
 <p class="tz a-blur" style="--i:2">二つの祭式章、二つの伝承史</p>
@@ -843,7 +942,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <p class="src a-fade" style="--i:11;margin-top:16px">Coverage, Levenshtein on lemmatised text · MS = Maitrāyaṇī, KS = Kāṭhaka, TS = Taittirīya Saṃhitā · joint work with Kyoko Amano et al.</p>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="ai" class="slide" aria-label="Slide 18 of 21">
+<section id="ai" class="slide" aria-label="Slide 18 of 23">
 <p class="kick a-fade" style="--i:0">AI, carefully ｜ AI の使い方</p>
 <h2 class="t a-blur" style="--i:1">ICoMa measures. The AI comments.</h2>
 <p class="tz a-blur" style="--i:2">ICoMa が測り、AI が注釈する。</p>
@@ -855,7 +954,35 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <div class="fragment" style="margin-top:34px"><p class="keymsg">Evidence first, interpretation second. Your API key stays in your browser.</p><p class="keymsgz">証拠が先、解釈は後。API キーはブラウザの外に出ない。</p></div>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="takeaways" class="slide" aria-label="Slide 19 of 21">
+<section id="landscape" class="slide ink" aria-label="Slide 19 of 23">
+<canvas class="viz" data-viz="landscape" role="img" aria-label="Hand-drawn map of text reuse tools. Horizontal axis: how much text, from two texts to millions of pages. Vertical axis: what comes out, from lists of reused passages to ranked parallels to an edition with synopsis and apparatus. passim, BLAST-based detection and TextPAIR sit at library scale with passage lists; TRACER in the middle with scored pairs; Tesserae on the left with ranked parallels; ICoMa at the top left with an apparatus. Each tool is labelled with how it accepts a match: a minimum the user sets, a rank, or a test against chance. An arrow leads from the library tools to ICoMa: find candidates, then collate"></canvas>
+<p class="tag">notebook ノート · other tools 他のツールとの比較</p>
+<div class="cap" data-k="0"><p class="cap-e">Two questions: <mark>how much text</mark>, and what comes out?</p><p class="cap-z">二つの問い：<mark>どれだけの量</mark>を扱い、何が出てくるか。</p></div>
+<div class="cap" data-k="1"><p class="cap-e">Library tools find reuse in <mark>millions of pages</mark>.</p><p class="cap-z">大規模向けのツールは、<mark>数百万頁</mark>から再利用を探す。</p></div>
+<div class="cap" data-k="2"><p class="cap-e">TRACER: ~700 algorithms in six steps — <mark>you choose</mark>.</p><p class="cap-z">TRACER：約700のアルゴリズムを6段階で。<mark>選ぶのは利用者</mark>。</p></div>
+<div class="cap" data-k="3"><p class="cap-e">Tesserae <mark>ranks</mark> parallels by rare shared words.</p><p class="cap-z">Tesserae は共有する稀な語で並行箇所を<mark>順位づける</mark>。</p></div>
+<div class="cap" data-k="4"><p class="cap-e">ICoMa tests two witnesses <mark>against chance</mark>.</p><p class="cap-z">ICoMa は二つの証本を<mark>偶然と比べて</mark>検定する。</p></div>
+<div class="cap" data-k="5"><p class="cap-e">Complementary: find at scale, then <mark>collate</mark> with ICoMa.</p><p class="cap-z">相補的：大規模に探し、ICoMa で<mark>照合</mark>する。</p></div>
+<i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i><i class="fragment stepmark"></i>
+</section>
+<section id="tools" class="slide" aria-label="Slide 20 of 23">
+<p class="kick a-fade" style="--i:0">Comparison ｜ 比較</p>
+<h2 class="t a-blur" style="--i:1">Text reuse tools side by side</h2>
+<p class="tz a-blur" style="--i:2">テキスト再利用検出ツールの比較</p>
+<div class="cmp">
+<div class="cr ch a-fade" style="--i:3"><p>Tool<i>ツール</i></p><p>Scale<i>規模</i></p><p>Finds candidates by<i>候補の見つけ方</i></p><p class="kc">Keeps a match if<i>採否の基準</i></p><p>Gives you<i>出力</i></p><p>Runs<i>実行環境</i></p></div>
+<div class="cr a-rise" style="--i:4"><p><b>passim</b></p><p>newspapers, books</p><p>shared n-grams → alignment</p><p class="kc">minimum shared n-grams &amp; length <s>set by you</s></p><p>reuse clusters (JSON)</p><p>Spark · command line</p></div>
+<div class="cr a-rise" style="--i:5"><p><b>BLAST</b> (Turku)</p><p>millions of OCR pages</p><p>letters as amino acids → BLAST</p><p class="kc">BLAST score <s>statistics built for proteins</s></p><p>reuse clusters · Reception Reader</p><p>computing cluster</p></div>
+<div class="cr a-rise" style="--i:6"><p><b>TRACER</b></p><p>corpora</p><p>6 steps, ~700 algorithms</p><p class="kc">resemblance score <s>thresholds set by you</s></p><p>scored sentence pairs</p><p>Java · command line</p></div>
+<div class="cr a-rise" style="--i:7"><p><b>TextPAIR</b></p><p>thousands of texts</p><p>word shingles → alignment</p><p class="kc">minimum shared shingles &amp; length <s>set by you</s></p><p>web database of passages</p><p>Linux / Docker · web view</p></div>
+<div class="cr a-rise" style="--i:8"><p><b>Tesserae</b></p><p>two texts or corpora</p><p>≥ 2 shared words or lemmas per line</p><p class="kc">ranked by rarity &amp; distance <s>no significance test</s></p><p>ranked list of parallels</p><p>website · Latin, Greek, English</p></div>
+<div class="cr cme a-rise" style="--i:9"><p><b>ICoMa</b></p><p>two witnesses, any script</p><p>rare-word seeds → SIA alignment</p><p class="kc">E-value against shuffled text <s>calibrated for each pair</s></p><p>synopsis · typed apparatus · TEI</p><p>in the browser</p></div>
+</div>
+<i class="fragment stepmark"></i>
+<p class="src a-fade" style="--i:10">Smith et al. (passim) · Vesanto et al. 2017; Reception Reader 2023 (BLAST) · Büchler (TRACER manual) · ARTFL Project (TextPAIR) · Coffee, Forstall et al. (Tesserae)</p>
+<div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
+</section>
+<section id="takeaways" class="slide" aria-label="Slide 21 of 23">
 <p class="kick a-fade" style="--i:0">Take-aways ｜ まとめ</p>
 <h2 class="t a-blur" style="--i:1">Three things to remember</h2>
 <p class="tz a-blur" style="--i:2">覚えておいてほしい三つのこと</p>
@@ -869,7 +996,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 </div>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="sources" class="slide" aria-label="Slide 20 of 21">
+<section id="sources" class="slide" aria-label="Slide 22 of 23">
 <p class="kick a-fade" style="--i:0">References ｜ 参考文献</p>
 <h2 class="t a-blur" style="--i:1">Sources</h2>
 <p class="tz a-blur" style="--i:2">資料と文献</p>
@@ -892,7 +1019,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 </div>
 <div class="foot"><p class="fl">ICoMa · DALA 2026</p><p class="pg"></p></div>
 </section>
-<section id="thanks" class="slide sec-div" aria-label="Slide 21 of 21">
+<section id="thanks" class="slide sec-div" aria-label="Slide 23 of 23">
 <span class="vlabel" aria-hidden="true">御清聴感謝</span>
 <span class="seal seal-name" aria-hidden="true">宮川</span>
 <p class="kick a-fade" style="--i:0">Thank you ｜ ありがとうございました</p>
@@ -927,7 +1054,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 <span id="pos"></span>
 <button id="b-next" type="button" aria-label="Next">▶</button>
 </div>
-<div id="fontload" aria-hidden="true">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 ⲁⲃⲅⲇⲉⲍⲏⲑⲓⲕⲗⲙⲛⲝⲟⲡⲣⲥⲧⲩⲫⲭⲯⲱϣϥϧϩϫϭϯ 　、。々「」あいうえおかがきくけこごさざしじすずせそぞただちっつてでとどなにねのはばびぶへべほぼまみむめもやよらりるれわをァアイウエオガキギクケコサザシジスセタチッテデトドナノハパビフブプヘベボポマムャラリルロンヴヶ・ー一三上不両並中丸主事二人他付代以仮会伝伸体使例価係保倍値偶先入全公共具典再写出分切列初判別利創力加助動化十単原参受古史各合同名向告味問回因図固国國在均型埋城報壱変外大央子字学定実宮対尤尺尾山崩川工市帯平年序底度式弐引強当彙形待後御応性恵情意感所手承技拝拠探推描揺改数整文料断新方既日旧明春更書最月有望期木本杜来松校核格械検業極標横機欠比水池決河沿泉法波注消深清減渡測準漢火点無然照片版物状献率現産用甫田由町画界異畳白的目知研破確示礼社祖神祭福秒移稀種穴究空窓章第等筑箇算節系索累組結絞継綴総緒線編縦置群習考者聴育能脱自良芭草荒落蕉蛙行術表被裾複西要覆見覚覧観角解言訂計訓設訳証評詞詠認語誤読謝谷資質足距身転込近送逐通速連道違適部都釈重量開間関閲閾限院隙際集離青面音項順類飛高（）：＝？｜</div>
+<div id="fontload" aria-hidden="true">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 ⲁⲃⲅⲇⲉⲍⲏⲑⲓⲕⲗⲙⲛⲝⲟⲡⲣⲥⲧⲩⲫⲭⲯⲱϣϥϧϩϫϭϯ 　、。々「」あいうえおかがきぎくけこごさざしじすずせそぞただちっつづてでとどなにねのはばびぶへべほぼまみむめもやよらりるれわをァアイウエオガキギクケコゴサザシジスズセタチッツテデトドナノハパビフブプヘベボポマムャラリルロンヴヶ・ー一万三上不両並中丸主事二人他付代以仮会伝伸位体何使例価係保倍候値偶先入全公共具典再写出分切列初判別利創力加助動化十単原参受古史各合同名向否告問回因図固国國在均型城基報境壱変外大央子字学定実宮対尤尺尾山崩川工市帯平年序底度式弐引強当彙形待後御応性恵情意感所手扱承技拝拠採探推描揺改数整文料断新方既日旧明春更書最月有望期木本杜来松校核格械検業極標模横機欠段比水池決河沿泉法波注消深清減渡測準漢火点無然照片版物献率現環産用甫田由町画界異畳白百的目相知研破確示礼社祖神祭福秒移稀種穴究空窓章第等筑箇算節系約索累組結絞継綴総緒線編縦置群習考者聴育能脱良芭草荒落蕉蛙行術表被補複西要覆見規覚覧観角解言訂計訓設訳証評詞詠認語誤読謝谷象資質足距転較辞込近送逐通速道違適選部都釈重量開間関閲閾限院階際集離青面音頁項順類飛高（）：＝？｜</div>
 <div id="notes" aria-live="polite"></div>
 <div id="help" role="dialog" aria-label="Keys"><div>
 <h2>Keys ｜ 操作</h2>
@@ -946,7 +1073,7 @@ video.dv{display:block;width:1560px;height:877.5px;background:#F4F1EA;object-fit
 </table>
 <p>Stroke outlines and stroke order of the brushed characters: hanzi-writer-data (Arphic PL KaiTi), Arphic Public License. Mark data: Coptic SCRIPTORIUM (Sahidica ed. J. W. Wells, academic use; Bohairic ed. Horner).</p>
 </div></div>
-<script type="application/json" id="notes-data">{"cover": "[Slide 1 · cover · 0:00–0:52]\nGood morning, and thank you, Professor Hashimoto, for the invitation. [pause]\nI am So Miyagawa from the University of Tsukuba. Today I will introduce ICoMa, a machine for finding text reuse and intertextuality, which runs in an ordinary web browser.\nI built it mainly for classical literature: Coptic, Greek, Latin, Sanskrit, Chinese and Japanese. And three days ago I released a new version with a new algorithm, called SIA. Most of this talk is about how SIA decides that two passages are really related.\n(click)", "quote": "[Slide 2 · quote · 0:52–2:26]\nThe theme of this symposium is \"The Sound of Water\", so let me begin with Bashō — but not with the frog.\nIn 757, Du Fu wrote a spring poem in the occupied capital: \"The state is broken; mountains and rivers remain. Spring in the city; grass and trees are deep.\" (click)\nIn 1689, Bashō stood at Hiraizumi and quoted these lines in Oku no hosomichi. (click)\nIf we compare the two, some characters are simply identical. (click)\nSome are the same word, but written in another form — 國 and 国 — or read in Japanese: 在 becomes あり. (click)\nAnd one phrase is changed: \"grass and trees are deep\" becomes \"the grass is green\". (click)\nAny machine that compares texts has to tell these three things apart — identical, written differently, changed — and it has to do it in any script. That is what ICoMa tries to do.\n(click)", "icoma": "[Slide 3 · icoma · 2:26–3:38]\nSo what is ICoMa? You give it two texts — I call them witness alpha and witness beta — and it gives you back the parallel passages, a critical apparatus and figures.\nIt runs in the browser: nothing to install, and the collation runs on your own computer.\nIt handles many scripts: Latin, Greek, Coptic, Syriac, Hebrew, Arabic, Devanagari, Chinese and Japanese.\nIts output is meant for philologists: a synopsis, a negative apparatus, TEI, and reports.\n⟨And it is open: CC BY, on GitHub, with the interface in seven languages.⟩ (click)\nThe newest version, 3.6, came out on the 8th of December. Its new default algorithm is SIA. Let me show you how it looks in use.\n(click)", "demo1": "[Slide 4 · demo1 · 3:38–4:28]\nThis is a real run. I open ICoMa; for collation, no AI key is needed. I load two files: the Sahidic and the Bohairic Gospel of Mark. SIA is the default, with E at most 0.01 and learning switched on. One click, and a few seconds later: 165 significant passages, eighty-five per cent of the text covered, sixty correspondences learned. Every ribbon is one passage.\nTo see why I needed SIA, let us first look at how texts are usually compared.\n(click)", "p1": "[Slide 5 · p1 · 4:28–4:37]\nPart one: comparing two texts — the classic toolbox, and where it breaks.\n(click)", "measures": "[Slide 6 · measures · 4:37–6:00]\nHere is a real example: Mark 2:5, \"Son, your sins are forgiven\", in two dialects of Coptic, Sahidic above and Bohairic below. (click)\nMost tools — including earlier versions of ICoMa — cut both texts into windows of n words and compare every window with every other window. (click)\nOne measure is edit distance: how many letters must change. ϫⲉⲡⲁϣⲏⲣⲉ and ϫⲉⲡⲁϣⲏⲣⲓ, \"my son\", differ by one vowel: about 89 per cent similar. (click)\nAnother is set overlap, the Jaccard index. It ignores order and asks which words are identical. Here only two words are, out of seven: 29 per cent — although this is obviously the same verse. (click)\nFinally a threshold decides: keep the window, or drop it. But which window size? Which threshold? Each choice gives a different result.\n(click)", "problem": "[Slide 7 · problem · 6:00–6:49]\nAnd this is the catch. Spelling, dialect and word division change from text to text. A setting that is perfect for two Greek manuscripts is wrong for Sahidic against Bohairic. In the benchmark I will show you later, no single setting was best for every test set. And the best setting is known only in hindsight — after you already know the answer.\nSo I asked a different question. Not \"is this similar enough?\", but \"could this similarity be chance?\"\n(click)", "p2": "[Slide 8 · p2 · 6:49–7:10]\nPart two: SIA, Significance-tested, Information-weighted Alignment. The name also recalls Sia, the Egyptian personification of perception. SIA does four things: it weighs words, it searches, it tests against chance, and it learns.\n(click)", "bits": "[Slide 9 · bits · 7:10–8:51]\nFirst, weighing. Every word gets a weight in bits: minus log two of its probability in the two texts. In Mark, ⲁⲩⲱ, \"and\", weighs about five bits. ϫⲉⲡⲁϣⲏⲣⲉ, \"my son\", weighs thirteen. Sharing a rare word is strong evidence that one text depends on the other; sharing \"and\" is weak evidence. (click)\nSecond, spelling. Before comparing, ICoMa folds known spelling variation — Coptic vowel interchange, ϯ for ⲧⲓ, Greek iotacism, Latin u and v — so ϫⲉⲡⲁϣⲏⲣⲉ and ϫⲉⲡⲁϣⲏⲣⲓ become one class. ⟨Near spellings get partial credit.⟩ (click)\nThird, every aligned pair adds or subtracts bits: matches add their weight minus one, mismatches subtract two, and a gap costs five bits to open. In this verse the total climbs to about seventeen and a half bits. (click)\nFourth, editions divide Coptic bound groups differently. SIA can align two or three words with one, so a differently divided group still aligns. (click)\nThe sum is, approximately, a log-likelihood ratio in bits: \"copied\" against \"independent\".\n(click)", "search": "[Slide 10 · search · 8:51–10:18]\nHow does SIA search? Imagine a dot plot: witness alpha along the bottom, beta up the side. Every place where both texts share a rare word is a seed. Rarest words first. (click)\nEach seed grows along the diagonal, word by word, as long as the score does not drop by more than ten bits — biologists call this X-drop extension. (click)\nPieces on neighbouring diagonals are chained, and a banded Smith–Waterman–Gotoh alignment fills in the gaps between them. (click)\nWhere one witness has four or more words that the other lacks — for example, a commentary between two quotations — the alignment is cut into pieces. (click)\nThis is the real result for the whole Gospel of Mark, Sahidic against Bohairic: about eight and nine thousand words, 165 alignments, all on one diagonal, found in a few seconds.\n(click)", "chance": "[Slide 11 · chance · 10:18–11:50]\nNow the key question: could this be chance? To find out, ICoMa takes witness beta and shuffles its words. Same words, same frequencies, no order. (click)\nIt runs exactly the same search against the shuffled text, three times. Whatever it finds there is, by construction, chance. (click)\nIt fits an exponential curve to the tail of these chance scores. That gives every real alignment an E-value: how many alignments this strong we would expect by chance in a comparison of this size. ⟨This is the same statistics as BLAST in bioinformatics, but calibrated for each pair of texts, in the browser.⟩ (click)\nFor Mark, an E-value of 0.01 corresponds to about 29 bits. The strongest real passage scores 388 bits. (click)\nBy default, ICoMa reports only alignments with E at most 0.01. There is no similarity threshold to guess; the question is answered by the texts themselves.\n(click)", "learn": "[Slide 12 · learn · 11:50–13:16]\nThe last ingredient is learning. Sahidic and Bohairic often use different words for the same thing. \"And\" is ⲁⲩⲱ in Sahidic, ⲟⲩⲟϩ in Bohairic. No spelling rule will ever make these similar. (click)\nBut the significant alignments keep setting them opposite each other — in Mark, 270 times. (click)\nSo after the first pass, ICoMa counts these pairs. A pair seen at least three times, and in at least a quarter of either word's aligned occurrences, becomes a correspondence: \"to them\", \"of God\", \"immediately\", \"like\", \"he went\". ⟨This is how biologists estimate substitution matrices from aligned blocks.⟩ (click)\nThen it searches again, with the new pairs in the kernel, and recalibrates the chance model. (click)\nFor Mark, this raises F1 from 0.824 to 0.901. Nobody gave ICoMa a dialect dictionary; it learned it from the two texts.\n(click)", "results": "[Slide 13 · results · 13:16–14:43]\nDoes it work? I built a benchmark from Coptic SCRIPTORIUM: biblical quotations planted in Shenoute and in the Apophthegmata Patrum, with four levels of scribal, lexical and word-division change, the same design in Greek, and two real dialect pairs. F1 asks two things at once: did we find the planted passages, and only them?\nThe previous default of ICoMa reaches an F1 of 0.606 on average. The best single setting of the old measures reaches 0.855. Even an oracle — the best measure and setting chosen separately for each test set, with hindsight — reaches 0.914. (click)\nSIA, with no setting chosen at all, reaches 0.975. (click)\nOn real Sahidic against Bohairic Mark the difference is larger: the oracle gets 0.609, SIA 0.901.\nOne honest caveat: the synthetic test sets were held out, but I looked at the real pairs during development.\n(click)", "p3": "[Slide 14 · p3 · 14:43–14:57]\nPart three: what a philologist gets out of it — the synopsis, the apparatus, and the files you can take home.\n(click)", "apparatus": "[Slide 15 · apparatus · 14:57–16:09]\nThis is real output, from the run on the whole of Mark: verses 2:5 to 7, the healing of the paralytic. Alpha, Sahidic, is the base text. The heading gives the E-value of this passage: three times ten to the minus eighty-three. That is not chance.\nThe synopsis colours every difference, and the apparatus lists them in the familiar form: lemma, square bracket, reading of beta. Each entry is typed: a spelling difference, ϫⲉⲡⲁϣⲏⲣⲉ against ϫⲉⲡⲁϣⲏⲣⲓ; a different form; an addition, ⲥⲉⲭⲏ; and lexical changes — \"scribes\" in one dialect, a different word in the other. (click)\nOmissions also receive a possible mechanical cause, such as homoeoteleuton, haplography or dittography — the traditional categories of textual criticism.\n(click)", "demo2": "[Slide 16 · demo2 · 16:09–16:56]\nAnd this is the same run in the browser. I filter for ϫⲉⲡⲁϣⲏⲣⲉ, \"my son\", and the passage of Mark 2:5 appears with its E-value. One click turns the synopsis into the apparatus, entry by entry. The findings tab measures order, transpositions and material unique to each witness.\nEverything can be taken home: reports in five formats, spreadsheets with the E-values, a TEI apparatus valid against tei_all, and one research package that ICoMa can reopen later.\n(click)", "vedic": "[Slide 17 · vedic · 16:56–18:01]\nOne case from Vedic Sanskrit, joint work with Kyoko Amano and colleagues. The Black Yajurveda survives in several recensions, transmitted by different schools: here the Maitrāyaṇī Saṃhitā, the Kāṭhaka Saṃhitā and the Taittirīya Saṃhitā. We compared the lemmatised texts, ritual by ritual.\nIn the Punarādhāna, the re-establishment of the sacred fires, Maitrāyaṇī and Kāṭhaka share 83 per cent; Taittirīya shares only about 20 with either. In the Agnyupasthāna, the worship of the fire, all three pairs lie between 30 and 50 per cent. (click)\nSo one section was taken over almost whole; the other grew from a shared ancestor. Same texts, different sections, different histories.\n(click)", "ai": "[Slide 18 · ai · 18:01–18:51]\nAnd where does AI come in? Carefully. ICoMa does the measuring: passages, E-values, the apparatus. Only then may a language model comment — Claude, Gemini, ChatGPT, or others through OpenRouter — and it receives ICoMa's evidence together with the question. It gives literal translations, describes each parallel, and checks every apparatus label. It comments; it does not decide. (click)\nEvidence first, interpretation second. The numbers come from the texts, not from the model. And your API key stays in your browser.\n(click)", "takeaways": "[Slide 19 · takeaways · 18:51–19:40]\nThree things to remember. First: significance replaces thresholds — report only what chance would rarely produce. Second: rare words count more, and spelling, dialect and word division are handled, even learned. Third: the output is philology — a synopsis, a typed apparatus, TEI.\nICoMa is free and open. ⟨If you have two texts and a suspicion, you can test it in a few minutes.⟩ Please try it with your own texts — the QR code is on the screen.\n(click)", "sources": "[Slide 20 · sources · reference, click on]\n(Sources — no need to read aloud.)\n(click)", "thanks": "[Slide 21 · thanks · 19:41–20:01]\nThank you very much. And since this symposium is called \"The Sound of Water\": I hope a few of your texts will soon make a splash in ICoMa. I look forward to your questions."}</script>
+<script type="application/json" id="notes-data">{"cover": "[Slide 1 · cover · 0:00–0:52]\nGood morning, and thank you, Professor Hashimoto, for the invitation. [pause]\nI am So Miyagawa from the University of Tsukuba. Today I will introduce ICoMa, a machine for finding text reuse and intertextuality, which runs in an ordinary web browser.\nI built it mainly for classical literature: Coptic, Greek, Latin, Sanskrit, Chinese and Japanese. And three days ago I released a new version with a new algorithm, called SIA. Most of this talk is about how SIA decides that two passages are really related.\n(click)", "quote": "[Slide 2 · quote · 0:52–2:26]\nThe theme of this symposium is \"The Sound of Water\", so let me begin with Bashō — but not with the frog.\nIn 757, Du Fu wrote a spring poem in the occupied capital: \"The state is broken; mountains and rivers remain. Spring in the city; grass and trees are deep.\" (click)\nIn 1689, Bashō stood at Hiraizumi and quoted these lines in Oku no hosomichi. (click)\nIf we compare the two, some characters are simply identical. (click)\nSome are the same word, but written in another form — 國 and 国 — or read in Japanese: 在 becomes あり. (click)\nAnd one phrase is changed: \"grass and trees are deep\" becomes \"the grass is green\". (click)\nAny machine that compares texts has to tell these three things apart — identical, written differently, changed — and it has to do it in any script. That is what ICoMa tries to do.\n(click)", "icoma": "[Slide 3 · icoma · 2:26–3:38]\nSo what is ICoMa? You give it two texts — I call them witness alpha and witness beta — and it gives you back the parallel passages, a critical apparatus and figures.\nIt runs in the browser: nothing to install, and the collation runs on your own computer.\nIt handles many scripts: Latin, Greek, Coptic, Syriac, Hebrew, Arabic, Devanagari, Chinese and Japanese.\nIts output is meant for philologists: a synopsis, a negative apparatus, TEI, and reports.\n⟨And it is open: CC BY, on GitHub, with the interface in seven languages.⟩ (click)\nThe newest version, 3.6, came out on the 8th of December. Its new default algorithm is SIA. Let me show you how it looks in use.\n(click)", "demo1": "[Slide 4 · demo1 · 3:38–4:28]\nThis is a real run. I open ICoMa; for collation, no AI key is needed. I load two files: the Sahidic and the Bohairic Gospel of Mark. SIA is the default, with E at most 0.01 and learning switched on. One click, and a few seconds later: 165 significant passages, eighty-five per cent of the text covered, sixty correspondences learned. Every ribbon is one passage.\nTo see why I needed SIA, let us first look at how texts are usually compared.\n(click)", "p1": "[Slide 5 · p1 · 4:28–4:37]\nPart one: comparing two texts — the classic toolbox, and where it breaks.\n(click)", "measures": "[Slide 6 · measures · 4:37–5:52]\nHere is a real example: Mark 2:5, \"Son, your sins are forgiven\", in Sahidic above and Bohairic below. (click)\nMost tools — including earlier versions of ICoMa — cut both texts into windows of n words and compare every window with every other. (click)\nOne measure is edit distance: how many letters must change. ϫⲉⲡⲁϣⲏⲣⲉ and ϫⲉⲡⲁϣⲏⲣⲓ, \"my son\", differ by one vowel: about 89 per cent similar. (click)\nAnother is set overlap, the Jaccard index: which words are identical, ignoring order. Here only two of seven: 29 per cent — although this is obviously the same verse. (click)\nFinally a threshold decides: keep or drop. But which window size? Which threshold? Each choice gives a different result.\n(click)", "problem": "[Slide 7 · problem · 5:52–6:41]\nAnd this is the catch. Spelling, dialect and word division change from text to text. A setting that is perfect for two Greek manuscripts is wrong for Sahidic against Bohairic. In the benchmark I will show you later, no single setting was best for every test set. And the best setting is known only in hindsight — after you already know the answer.\nSo I asked a different question. Not \"is this similar enough?\", but \"could this similarity be chance?\"\n(click)", "p2": "[Slide 8 · p2 · 6:41–7:01]\nPart two: SIA, Significance-tested, Information-weighted Alignment. The name also recalls Sia, the Egyptian personification of perception. SIA does four things: it weighs words, it searches, it tests against chance, and it learns.\n(click)", "bits": "[Slide 9 · bits · 7:01–8:21]\nFirst, weighing. Every word weighs some bits: the rarer the word, the heavier. In Mark, ⲁⲩⲱ, \"and\", weighs about five bits; ϫⲉⲡⲁϣⲏⲣⲉ, \"my son\", thirteen. Sharing a rare word is strong evidence of copying; sharing \"and\" is weak. (click)\nSecond, spelling. ICoMa folds known variation — Coptic vowel interchange, Greek iotacism, Latin u and v — so ϫⲉⲡⲁϣⲏⲣⲉ and ϫⲉⲡⲁϣⲏⲣⲓ become one class. ⟨Near spellings get partial credit.⟩ (click)\nThird, every aligned pair adds or subtracts bits, and a gap costs. In this verse the total climbs to about seventeen and a half bits. (click)\nFourth, editions divide Coptic bound groups differently; SIA can align two or three words with one. (click)\nThe total says how much likelier copying is than chance: a log-likelihood ratio, in bits.\n(click)", "search": "[Slide 10 · search · 8:21–9:32]\nHow does SIA search? Imagine a dot plot: witness alpha along the bottom, beta up the side. Every shared rare word is a seed. (click)\nEach seed grows along the diagonal, word by word, until the score drops by ten bits — biologists call this X-drop extension. (click)\nNeighbouring pieces are joined, and the gaps between them are aligned word by word. (click)\nWhere one witness has four or more extra words — a commentary, say — the alignment is cut. (click)\nThis is the real result for the whole Gospel of Mark, Sahidic against Bohairic: about eight and nine thousand words, 165 alignments, all on one diagonal, in a few seconds.\n(click)", "chance": "[Slide 11 · chance · 9:32–10:46]\nNow the key question: could this be chance? ICoMa shuffles the words of witness beta: same words, same frequencies, no order. (click)\nIt runs exactly the same search against the shuffled text, three times. Whatever it finds there is, by construction, chance. (click)\nA curve fitted to these chance scores gives every real alignment an E-value: how many alignments this strong pure chance would produce. ⟨It is BLAST's statistics, calibrated for each pair of texts.⟩ (click)\nFor Mark, an E-value of 0.01 corresponds to about 29 bits. The strongest real passage scores 388. (click)\nBy default ICoMa reports only alignments with E at most 0.01. There is no similarity threshold to guess: the texts answer the question themselves.\n(click)", "learn": "[Slide 12 · learn · 10:46–12:00]\nThe last ingredient is learning. Sahidic and Bohairic often use different words for the same thing: \"and\" is ⲁⲩⲱ in Sahidic, ⲟⲩⲟϩ in Bohairic. No spelling rule makes these similar. (click)\nBut the significant alignments keep setting them opposite each other — in Mark, 270 times. (click)\nSo after the first pass, ICoMa counts such pairs. A pair seen at least three times, in at least a quarter of either word's occurrences, becomes a correspondence. ⟨Biologists estimate substitution matrices the same way.⟩ (click)\nThen it searches again with these pairs, and recalibrates the chance model. (click)\nFor Mark, F1 rises from 0.82 to 0.90. Nobody gave ICoMa a dialect dictionary; it learned one from the two texts.\n(click)", "results": "[Slide 13 · results · 12:00–13:14]\nDoes it work? I built a benchmark from Coptic SCRIPTORIUM: biblical quotations planted in Shenoute and the Apophthegmata Patrum at four levels of change, the same design in Greek, and two real dialect pairs. F1 asks: did we find the planted passages, and only them?\nICoMa's previous default reaches 0.606 on average; the best single setting of the old measures, 0.855; even an oracle — the best setting chosen per test set, with hindsight — 0.914. (click)\nSIA, with no setting chosen at all, reaches 0.975. (click)\nOn real Sahidic against Bohairic Mark the gap is larger: oracle 0.609, SIA 0.901. One caveat: the synthetic test sets were held out, but I looked at the real pairs during development.\n(click)", "p3": "[Slide 14 · p3 · 13:14–13:28]\nPart three: what a philologist gets out of it — the synopsis, the apparatus, and the files you can take home.\n(click)", "apparatus": "[Slide 15 · apparatus · 13:28–14:28]\nThis is real output from the run on the whole of Mark: 2:5 to 7, the healing of the paralytic, with Sahidic as base text. The heading gives the E-value: three times ten to the minus eighty-three. That is not chance.\nThe synopsis colours every difference, and the apparatus lists them in the familiar form: lemma, bracket, reading of beta. Each entry is typed: spelling, ϫⲉⲡⲁϣⲏⲣⲉ against ϫⲉⲡⲁϣⲏⲣⲓ; form; addition; and lexical — a different word for \"scribes\". (click)\nOmissions also receive a possible mechanical cause: homoeoteleuton, haplography or dittography — the traditional categories of textual criticism.\n(click)", "demo2": "[Slide 16 · demo2 · 14:28–15:14]\nAnd this is the same run in the browser. I filter for ϫⲉⲡⲁϣⲏⲣⲉ, \"my son\", and the passage of Mark 2:5 appears with its E-value. One click turns the synopsis into the apparatus, entry by entry. The findings tab measures order, transpositions and material unique to each witness.\nEverything can be taken home: reports in five formats, spreadsheets with the E-values, a TEI apparatus valid against tei_all, and one research package that ICoMa can reopen later.\n(click)", "vedic": "[Slide 17 · vedic · 15:14–16:19]\nOne case from Vedic Sanskrit, joint work with Kyoko Amano and colleagues. The Black Yajurveda survives in several recensions, transmitted by different schools: here the Maitrāyaṇī Saṃhitā, the Kāṭhaka Saṃhitā and the Taittirīya Saṃhitā. We compared the lemmatised texts, ritual by ritual.\nIn the Punarādhāna, the re-establishment of the sacred fires, Maitrāyaṇī and Kāṭhaka share 83 per cent; Taittirīya shares only about 20 with either. In the Agnyupasthāna, the worship of the fire, all three pairs lie between 30 and 50 per cent. (click)\nSo one section was taken over almost whole; the other grew from a shared ancestor. Same texts, different sections, different histories.\n(click)", "ai": "[Slide 18 · ai · 16:19–17:10]\nAnd where does AI come in? Carefully. ICoMa does the measuring: passages, E-values, the apparatus. Only then may a language model comment — Claude, Gemini, ChatGPT, or others through OpenRouter — and it receives ICoMa's evidence together with the question. It gives literal translations, describes each parallel, and checks every apparatus label. It comments; it does not decide. (click)\nEvidence first, interpretation second. The numbers come from the texts, not from the model. And your API key stays in your browser.\n(click)", "landscape": "[Slide 19 · landscape · 17:10–18:19]\nHow does ICoMa compare with existing tools? Two questions: how much text, and what comes out? (click)\nFor whole libraries there are passim, BLAST-based detection from Turku, and TextPAIR. They find reprints across millions of pages, even in noisy OCR. (click)\nTRACER, which I used on Coptic in Göttingen, combines some seven hundred algorithms in six steps; you choose them, and the threshold. (click)\nTesserae ranks parallels between Latin or Greek texts by rare shared words. (click)\nICoMa sits here: two witnesses, a test against chance, and an apparatus as output. (click)\nSo they are complementary: find candidates in a library, then collate and test them with ICoMa.\n(click)", "tools": "[Slide 20 · tools · 18:19–18:50]\nThe same comparison as a table. (click)\nLook at the fourth column: when is a match kept? By a minimum you set, by a rank — or, in ICoMa, by an E-value computed for this pair of texts. Each tool answers a different question; choose the one that fits yours.\n(click)", "takeaways": "[Slide 21 · takeaways · 18:50–19:39]\nThree things to remember. First: significance replaces thresholds — report only what chance would rarely produce. Second: rare words count more, and spelling, dialect and word division are handled, even learned. Third: the output is philology — a synopsis, a typed apparatus, TEI.\nICoMa is free and open. ⟨If you have two texts and a suspicion, you can test it in a few minutes.⟩ Please try it with your own texts — the QR code is on the screen.\n(click)", "sources": "[Slide 22 · sources · reference, click on]\n(Sources — no need to read aloud.)\n(click)", "thanks": "[Slide 23 · thanks · 19:40–20:01]\nThank you very much. And since this symposium is called \"The Sound of Water\": I hope a few of your texts will soon make a splash in ICoMa. I look forward to your questions."}</script>
 <!-- Stroke outlines and stroke order for the brushed characters: hanzi-writer-data (Arphic PL KaiTi), Arphic Public License. -->
 <script type="application/json" id="hanzi-data">{"水":{"s":["M 535 506 Q 538 699 560 762 Q 578 793 520 817 Q 486 836 465 830 Q 447 823 463 799 Q 485 771 486 736 Q 490 697 478 121 Q 477 97 463 88 Q 454 81 432 88 Q 407 94 382 99 Q 348 111 351 100 Q 352 93 373 78 Q 440 24 457 -5 Q 476 -41 493 -42 Q 508 -43 524 -7 Q 543 41 541 117 Q 531 294 534 470 L 535 506 Z","M 154 501 Q 141 501 139 492 Q 138 485 153 477 Q 199 452 227 461 Q 333 489 343 489 Q 359 486 347 456 Q 296 326 249 262 Q 201 190 114 119 Q 99 106 110 103 Q 120 102 141 113 Q 217 153 281 224 Q 342 288 419 454 Q 429 478 441 489 Q 456 501 447 511 Q 437 524 399 537 Q 378 549 336 530 Q 270 509 154 501 Z","M 590 446 Q 630 476 766 584 Q 787 603 814 615 Q 838 627 825 647 Q 809 666 779 681 Q 752 696 738 692 Q 723 691 729 675 Q 735 639 659 553 Q 620 508 577 459 C 557 436 566 428 590 446 Z","M 577 459 Q 555 484 535 506 C 515 528 516 494 534 470 Q 756 161 817 160 Q 898 169 967 175 Q 995 178 996 185 Q 997 192 964 205 Q 810 253 753 295 Q 690 346 590 446 L 577 459 Z"],"m":[[[473,814],[500,795],[521,770],[508,455],[507,91],[485,42],[442,56],[371,91],[369,98],[358,98]],[[147,491],[209,482],[354,512],[381,505],[392,495],[384,459],[353,387],[280,261],[187,160],[113,110]],[[737,682],[750,671],[766,637],[721,583],[591,461],[590,452]],[[539,500],[550,465],[618,387],[729,271],[782,229],[820,207],[990,185]]]},"比":{"s":["M 268 419 Q 299 415 375 436 Q 456 461 458 463 Q 465 473 461 480 Q 452 492 422 496 Q 398 499 317 466 Q 293 460 270 454 C 241 446 238 421 268 419 Z","M 270 454 Q 277 583 282 604 Q 286 623 273 633 Q 261 646 213 660 Q 195 664 188 658 Q 181 651 193 631 Q 212 601 219 563 Q 226 527 222 396 Q 218 287 196 228 Q 189 188 147 144 Q 134 131 142 107 Q 151 76 167 61 Q 180 51 195 67 Q 250 131 416 264 Q 434 276 436 286 Q 439 293 431 292 Q 419 291 279 209 Q 267 203 263 207 Q 256 211 258 230 Q 262 341 268 419 L 270 454 Z","M 575 431 Q 644 458 781 524 Q 806 537 834 541 Q 861 547 853 569 Q 843 591 818 614 Q 796 635 781 635 Q 766 636 768 621 Q 765 584 662 516 Q 620 489 576 459 C 551 442 547 420 575 431 Z","M 576 459 Q 586 642 603 705 Q 613 727 581 752 Q 554 770 532 782 Q 513 795 493 784 Q 480 777 503 747 Q 528 708 530 612 Q 530 534 523 377 Q 508 190 553 128 Q 601 80 694 70 Q 731 67 781 67 Q 860 67 919 92 Q 958 104 944 133 Q 919 190 903 289 Q 900 305 893 312 Q 884 319 881 302 Q 869 244 855 200 Q 849 170 823 153 Q 796 126 673 135 Q 625 142 609 153 Q 557 190 574 412 Q 574 422 575 431 L 576 459 Z"],"m":[[[273,425],[289,439],[323,444],[390,467],[427,475],[453,471]],[[196,651],[245,608],[247,590],[245,400],[226,215],[228,171],[273,178],[431,287]],[[778,625],[788,611],[795,576],[695,509],[588,452],[578,438]],[[501,774],[535,748],[561,711],[544,282],[553,202],[574,148],[617,118],[689,102],[789,102],[860,122],[884,137],[886,145],[890,303]]]},"偶":{"s":["M 230 518 Q 273 579 321 662 Q 346 713 369 738 Q 379 748 373 763 Q 369 776 338 799 Q 310 817 289 816 Q 270 813 279 791 Q 295 760 284 731 Q 250 637 195 548 Q 143 463 70 368 Q 60 358 58 351 Q 54 339 69 342 Q 109 352 203 482 Q 204 486 208 489 L 230 518 Z","M 208 489 Q 232 414 233 376 Q 232 355 232 332 Q 231 229 202 123 Q 192 78 226 27 Q 227 27 229 24 Q 247 8 259 35 Q 274 75 273 122 Q 276 372 285 428 Q 292 455 283 466 Q 241 512 230 518 C 207 537 199 518 208 489 Z","M 464 698 Q 454 705 418 713 Q 406 716 403 711 Q 396 705 404 690 Q 435 615 451 496 Q 454 460 473 435 Q 489 414 495 429 Q 498 438 499 450 L 499 473 Q 498 489 495 508 Q 476 626 470 667 C 466 697 466 697 464 698 Z","M 699 482 Q 718 454 737 445 Q 747 438 763 460 Q 778 487 804 631 Q 813 662 835 687 Q 848 700 836 714 Q 820 730 777 756 Q 761 763 689 745 Q 679 744 668 741 Q 620 732 464 698 C 435 692 441 658 470 667 Q 507 680 567 691 L 609 699 Q 721 726 738 710 Q 751 694 750 677 Q 728 521 710 507 C 697 485 697 485 699 482 Z","M 628 575 Q 655 582 681 586 Q 702 590 693 601 Q 683 614 661 616 Q 648 617 628 613 L 586 599 Q 549 587 517 576 Q 504 572 522 559 Q 531 555 586 566 L 628 575 Z","M 625 470 Q 662 477 699 482 C 729 486 737 494 710 507 Q 680 523 626 505 L 585 494 Q 539 484 499 473 C 470 465 469 451 499 450 Q 506 449 519 451 Q 552 458 585 463 L 625 470 Z","M 403 340 Q 385 358 351 356 Q 338 352 344 340 Q 383 270 351 139 Q 327 84 363 44 Q 370 31 380 37 Q 410 64 410 175 Q 410 268 414 298 C 417 328 417 329 403 340 Z","M 623 346 Q 803 376 826 352 Q 833 343 829 329 Q 825 130 811 101 Q 807 89 792 93 Q 758 97 720 104 Q 692 105 712 88 Q 788 39 820 0 Q 833 -16 846 -4 Q 864 14 873 42 Q 883 72 886 237 Q 885 298 904 329 Q 920 350 913 358 Q 906 371 854 404 Q 835 419 819 412 Q 791 402 737 392 Q 673 385 623 378 L 583 372 Q 517 365 482 355 Q 437 345 403 340 C 373 335 384 293 414 298 Q 427 297 440 302 Q 488 320 582 340 L 623 346 Z","M 621 233 Q 622 291 623 346 L 623 378 Q 624 426 625 470 L 626 505 Q 627 542 628 575 L 628 613 Q 628 614 629 616 Q 632 679 629 683 Q 619 693 609 699 C 585 717 555 718 567 691 Q 571 679 579 669 Q 585 650 586 599 L 586 566 Q 586 538 585 494 L 585 463 Q 584 423 583 372 L 582 340 Q 581 288 581 224 C 581 194 620 203 621 233 Z","M 704 256 Q 664 246 621 233 L 581 224 Q 545 217 510 208 Q 495 204 471 206 Q 461 205 458 197 Q 457 187 463 179 Q 482 166 508 148 Q 517 145 527 152 Q 545 165 715 238 C 743 250 733 263 704 256 Z","M 715 238 Q 748 174 760 168 Q 767 167 774 173 Q 781 182 782 203 Q 785 225 761 252 Q 707 306 692 306 Q 688 305 686 296 Q 686 287 704 256 L 715 238 Z"],"m":[[[290,801],[308,787],[328,752],[284,654],[223,548],[155,448],[94,374],[67,351]],[[229,511],[234,484],[255,448],[256,414],[254,283],[236,101],[242,36]],[[412,703],[439,678],[442,668],[485,435]],[[473,676],[499,693],[703,734],[742,734],[766,726],[790,694],[778,659],[765,577],[738,487],[714,483]],[[520,568],[573,577],[637,597],[665,600],[685,595]],[[503,456],[523,466],[702,503]],[[352,346],[380,324],[388,286],[388,208],[372,87],[374,47]],[[410,334],[430,322],[558,353],[796,384],[833,383],[848,374],[869,347],[858,287],[852,141],[838,71],[830,55],[811,58],[713,97]],[[575,688],[605,671],[608,628],[602,255],[586,232]],[[470,193],[515,179],[697,240],[699,247]],[[693,298],[747,231],[757,213],[764,178]]]},"校":{"s":["M 329 538 Q 416 569 417 570 Q 424 577 420 586 Q 413 596 385 600 Q 357 603 331 590 L 289 573 Q 199 540 125 527 Q 92 518 118 505 Q 158 486 207 503 Q 240 513 276 523 L 329 538 Z","M 326 414 Q 327 472 329 538 L 331 590 Q 332 686 353 750 Q 362 765 359 778 Q 352 788 298 821 Q 276 839 255 823 Q 251 819 256 803 Q 289 754 289 704 Q 289 643 289 573 L 284 419 Q 280 335 279 244 Q 273 165 252 93 Q 239 51 265 -6 Q 271 -24 279 -27 Q 285 -33 292 -25 Q 299 -21 310 -1 Q 320 24 319 54 Q 319 94 325 385 L 326 414 Z","M 276 523 Q 225 376 62 153 Q 56 143 68 142 Q 92 142 201 281 Q 244 339 284 419 C 352 553 286 551 276 523 Z","M 325 385 Q 341 369 375 325 Q 384 313 396 312 Q 403 311 409 321 Q 415 331 411 355 Q 410 371 386 387 Q 341 414 326 414 C 296 417 304 406 325 385 Z","M 591 758 Q 645 709 680 699 Q 695 698 703 712 Q 707 725 703 743 Q 684 785 599 798 Q 581 802 572 796 Q 566 795 570 782 Q 573 770 591 758 Z","M 497 606 Q 460 599 487 583 Q 532 559 587 574 Q 680 595 777 617 Q 820 629 827 635 Q 837 644 831 652 Q 824 664 794 671 Q 766 675 671 642 Q 562 614 497 606 Z","M 499 473 Q 484 440 432 360 Q 426 345 440 350 Q 483 386 539 441 Q 552 457 571 468 Q 587 478 576 492 Q 563 504 540 513 Q 519 522 509 518 Q 499 515 503 504 Q 507 489 499 473 Z","M 720 489 Q 765 459 812 423 Q 825 413 840 415 Q 850 416 853 428 Q 856 443 846 468 Q 833 507 712 532 Q 697 533 692 531 Q 688 527 690 515 Q 694 505 720 489 Z","M 655 208 Q 697 292 705 327 Q 715 370 726 384 Q 735 397 727 406 Q 715 419 689 427 Q 670 436 650 431 Q 638 427 645 413 Q 666 377 646 314 Q 636 277 619 245 L 600 215 Q 572 179 534 151 Q 482 114 371 77 Q 355 68 375 66 Q 538 57 632 172 L 655 208 Z","M 632 172 Q 755 16 818 14 Q 833 14 933 25 Q 946 26 959 31 Q 966 38 954 46 Q 939 53 822 91 Q 746 113 655 208 L 619 245 Q 591 278 560 316 Q 541 341 507 347 Q 497 350 487 343 Q 483 337 491 330 Q 498 324 505 319 Q 527 309 600 215 L 632 172 Z"],"m":[[[119,517],[179,517],[367,577],[412,578]],[[267,816],[308,776],[318,754],[310,641],[302,250],[283,61],[284,-14]],[[283,519],[260,422],[224,356],[178,282],[69,150]],[[329,407],[385,353],[395,327]],[[581,788],[658,746],[682,722]],[[489,596],[512,590],[561,592],[774,644],[821,645]],[[516,507],[534,479],[441,359]],[[697,525],[806,468],[838,430]],[[653,421],[686,395],[688,382],[665,289],[623,203],[576,151],[518,112],[450,86],[382,75]],[[495,338],[534,319],[655,175],[716,115],[767,76],[810,54],[950,36]]]},"謝":{"s":["M 254 748 Q 276 730 300 708 Q 313 696 330 698 Q 340 699 345 712 Q 349 728 338 757 Q 326 784 246 796 Q 230 797 224 795 Q 220 791 221 778 Q 225 768 254 748 Z","M 60 591 Q 47 590 44 581 Q 41 571 57 560 Q 94 536 153 554 Q 235 585 358 607 Q 374 610 374 617 Q 375 630 357 638 Q 329 648 307 643 Q 145 601 60 591 Z","M 167 492 Q 134 480 161 469 Q 203 454 250 474 Q 277 483 305 492 Q 317 496 319 498 Q 326 507 321 514 Q 312 524 285 526 Q 257 527 232 512 Q 208 500 167 492 Z","M 167 388 Q 134 376 161 365 Q 203 350 250 370 Q 277 379 305 388 Q 317 392 319 394 Q 326 403 321 410 Q 312 420 285 422 Q 257 423 232 408 Q 208 396 167 388 Z","M 154 282 Q 142 288 113 292 Q 103 296 99 290 Q 93 284 101 269 Q 126 217 142 130 Q 146 105 161 87 Q 177 66 182 81 Q 189 99 183 134 L 178 165 Q 166 237 165 258 C 164 278 164 278 154 282 Z","M 305 186 Q 320 247 337 265 Q 356 287 336 300 Q 318 310 295 325 Q 280 332 234 308 Q 198 295 154 282 C 125 273 136 249 165 258 Q 204 270 239 279 Q 263 285 269 275 Q 275 269 259 191 C 253 162 298 157 305 186 Z","M 183 134 Q 190 134 201 137 Q 237 147 315 159 Q 325 160 325 169 Q 325 176 305 186 L 259 191 Q 255 191 252 189 Q 209 174 178 165 C 149 157 153 132 183 134 Z","M 451 679 Q 469 715 534 780 Q 543 790 554 799 Q 570 812 556 826 Q 508 856 480 844 Q 470 840 476 828 Q 485 807 439 703 Q 433 691 427 676 C 416 648 437 653 451 679 Z","M 427 676 L 425 676 Q 415 686 405 689 Q 395 692 388 688 Q 381 684 384 676 Q 399 645 404 583 Q 405 523 410 348 C 411 318 446 327 446 357 Q 446 400 446 441 L 446 473 Q 446 507 446 537 L 446 570 Q 446 609 448 647 C 449 661 449 661 427 676 Z","M 558 283 Q 555 100 541 77 L 463 86 Q 439 98 441 83 Q 501 38 534 5 Q 547 -13 562 -17 Q 571 -21 579 -11 Q 616 38 615 87 Q 608 196 607 343 L 607 399 Q 607 618 619 643 Q 632 664 621 675 Q 602 693 566 708 Q 550 715 535 709 Q 502 690 451 679 C 418 671 399 637 448 647 Q 457 647 523 665 Q 539 668 547 658 Q 559 646 558 608 Q 559 494 560 396 L 558 283 Z","M 446 537 Q 491 544 525 548 Q 547 554 537 565 Q 527 578 502 581 Q 480 582 446 570 C 418 560 416 532 446 537 Z","M 446 441 Q 494 447 529 452 Q 551 458 541 469 Q 531 482 506 485 Q 484 486 446 473 C 418 463 416 437 446 441 Z","M 410 348 Q 353 341 353 340 Q 343 339 341 331 Q 340 321 347 314 Q 365 301 390 286 Q 397 283 408 290 Q 436 314 547 358 C 575 369 587 395 558 388 Q 503 375 446 357 L 410 348 Z","M 607 343 Q 631 373 630 380 Q 627 390 608 397 L 607 399 C 581 414 568 422 560 396 Q 559 395 559 391 Q 558 390 558 388 L 547 358 Q 486 240 260 67 Q 241 54 266 57 Q 365 72 530 250 Q 543 266 558 283 L 607 343 Z","M 841 522 Q 869 526 904 528 Q 940 528 946 538 Q 950 548 934 559 Q 880 592 842 574 L 792 559 Q 782 559 629 520 Q 611 516 626 503 Q 653 482 714 500 Q 753 512 792 516 L 841 522 Z","M 792 516 Q 792 375 792 133 Q 792 111 779 101 Q 775 98 709 107 Q 676 119 679 109 Q 680 102 700 87 Q 761 38 777 11 Q 795 -22 810 -23 Q 825 -24 839 11 Q 855 57 853 130 Q 840 326 841 522 L 842 574 Q 842 685 859 741 Q 875 772 820 793 Q 786 812 767 804 Q 749 797 766 775 Q 788 748 789 714 Q 790 698 792 559 L 792 516 Z","M 669 356 Q 685 332 703 305 Q 712 292 725 289 Q 734 288 741 297 Q 748 309 747 335 Q 746 353 724 370 Q 670 406 656 403 Q 652 400 650 389 Q 651 379 669 356 Z"],"m":[[[229,789],[304,747],[327,716]],[[55,578],[112,572],[302,620],[363,620]],[[161,481],[209,483],[268,503],[311,507]],[[161,377],[209,379],[268,399],[311,403]],[[107,283],[134,261],[141,241],[172,86]],[[163,279],[185,276],[251,299],[286,298],[304,279],[287,211],[268,202]],[[186,142],[202,155],[261,171],[316,168]],[[483,835],[498,827],[512,809],[444,688],[432,682]],[[395,679],[414,657],[424,625],[428,371],[413,360]],[[433,673],[456,664],[547,687],[587,658],[578,71],[559,39],[452,82]],[[454,543],[459,554],[474,560],[506,564],[529,558]],[[453,446],[464,461],[476,464],[508,467],[533,462]],[[353,328],[395,317],[532,365],[552,382]],[[619,379],[584,366],[506,257],[434,184],[336,104],[269,66]],[[628,511],[683,512],[865,553],[937,542]],[[773,789],[802,771],[822,746],[815,573],[822,121],[817,89],[801,59],[717,91],[698,100],[696,107],[685,107]],[[659,393],[711,344],[726,306]]]},"音":{"s":["M 477 795 Q 502 776 527 752 Q 542 740 558 742 Q 568 743 573 756 Q 577 772 566 801 Q 554 831 470 843 Q 454 846 448 843 Q 444 839 445 826 Q 449 816 477 795 Z","M 636 659 Q 648 662 664 664 Q 724 676 733 683 Q 743 690 739 700 Q 732 712 702 721 Q 675 727 566 697 Q 422 667 320 661 Q 283 657 308 638 Q 353 611 407 622 Q 495 637 589 651 L 636 659 Z","M 357 544 Q 384 490 407 474 Q 417 470 428 478 Q 435 487 437 500 Q 434 536 375 572 Q 363 579 354 578 Q 350 578 349 568 Q 348 558 357 544 Z","M 570 471 Q 612 540 625 567 Q 635 588 654 613 Q 667 625 660 635 Q 653 647 636 659 C 612 677 584 681 589 651 Q 598 618 544 487 Q 540 477 537 466 C 529 437 554 445 570 471 Z","M 537 466 Q 524 466 511 463 Q 333 441 122 416 Q 98 415 116 395 Q 152 362 192 372 Q 444 441 912 442 Q 934 442 939 452 Q 946 465 927 480 Q 861 529 800 509 Q 706 491 570 471 L 537 466 Z","M 385 329 Q 367 347 335 344 Q 322 340 328 328 Q 373 243 338 87 Q 313 23 347 -16 Q 354 -29 364 -23 Q 371 -16 379 3 L 389 35 Q 395 68 396 159 L 396 188 Q 397 273 399 296 C 400 317 400 317 385 329 Z","M 563 16 Q 591 -21 612 -55 Q 622 -74 632 -73 Q 648 -72 665 -38 Q 683 -1 680 46 Q 673 122 667 261 Q 666 292 682 314 Q 692 327 682 337 Q 664 356 612 380 Q 594 389 579 380 Q 513 350 385 329 C 355 324 370 290 399 296 Q 582 332 592 329 Q 595 328 599 325 Q 626 298 608 50 Q 604 37 594 37 C 573 16 559 22 563 16 Z","M 396 159 Q 400 159 405 159 Q 487 171 550 178 Q 574 182 565 196 Q 555 212 527 216 Q 500 220 396 188 C 367 179 366 159 396 159 Z","M 379 3 Q 389 -1 403 2 Q 455 12 563 16 C 593 17 614 18 594 37 Q 587 44 570 57 Q 554 66 523 59 Q 450 44 389 35 C 359 31 350 11 379 3 Z"],"m":[[[453,837],[531,793],[555,760]],[[312,651],[347,642],[396,644],[643,689],[695,697],[727,695]],[[358,570],[404,515],[414,490]],[[597,649],[622,624],[562,487],[542,470]],[[118,406],[180,396],[448,438],[816,477],[892,471],[925,459]],[[336,334],[364,313],[374,258],[375,181],[356,22],[358,-13]],[[395,327],[412,315],[597,356],[624,341],[643,321],[644,48],[631,-1],[632,-59]],[[401,166],[413,177],[508,195],[554,190]],[[386,7],[412,22],[549,39],[586,38]]]}}</script>
 <script>
@@ -987,7 +1114,7 @@ const CFG = {
   p2: { ch: 2, kind: 'div', num: '2', form: 'tail' }, bits: { ch: 2, tr: 'iris' }, search: { ch: 2, tr: 'scroll' }, chance: { ch: 2, tr: 'scroll' }, learn: { ch: 2, tr: 'scroll' }, results: { ch: 2, tr: 'zoom' },
   demo1: { ch: 0, tr: 'zoom' }, demo2: { ch: 3, tr: 'cube' },
   p3: { ch: 3, kind: 'div', num: '3', form: 'dotplot' }, apparatus: { ch: 3, tr: 'flip' }, outputs: { ch: 3, tr: 'cube' }, vedic: { ch: 3, tr: 'push' }, ai: { ch: 3, tr: 'swing' },
-  takeaways: { ch: 4, tr: 'warp' }, sources: { ch: 4, tr: 'cube' }, thanks: { ch: 4, kind: 'end', tr: 'warp' }
+  landscape: { ch: 4, tr: 'iris' }, tools: { ch: 4, tr: 'scroll' }, takeaways: { ch: 4, tr: 'warp' }, sources: { ch: 4, tr: 'cube' }, thanks: { ch: 4, kind: 'end', tr: 'warp' }
 };
 const cfgOf = s => CFG[s.id] || { ch: 0 };
 const iG = [18, 137, 123], iR = [229, 72, 45], iO = [196, 130, 12], iB = [39, 71, 199], iK = [34, 30, 51];
@@ -1269,7 +1396,12 @@ const SCENES = {
 };
 
 /* ---------- sketchbook scenes: hand-drawn explanations on paper, one item per click ---------- */
-const INK = '#221E33', RED = '#E5482D', BLU = '#2747C7', YEL = '#F2B233', GRN = '#12897B', GRY = '#8D8A99', WHT = '#FFFDF6', PAP = '#F3ECDD';
+let INK = '#221E33', RED = '#E5482D', BLU = '#2747C7', YEL = '#F2B233', GRN = '#12897B', GRY = '#8D8A99', WHT = '#FFFDF6', PAP = '#F3ECDD', VIO = '#6B4FC8', LBLU = '#C9D6FF', LORG = '#FFE2B8', LRED = '#FFD3CB', NEON = false;
+/* paper for the notebook look, a dark blueprint with neon ink for the animated look */
+const PAL = {
+  paper: { INK: '#221E33', RED: '#E5482D', BLU: '#2747C7', YEL: '#F2B233', GRN: '#12897B', GRY: '#8D8A99', WHT: '#FFFDF6', PAP: '#F3ECDD', VIO: '#6B4FC8', LBLU: '#C9D6FF', LORG: '#FFE2B8', LRED: '#FFD3CB' },
+  neon: { INK: '#ECF1FF', RED: '#FF5C7C', BLU: '#5FBBFF', YEL: '#FFD447', GRN: '#36F2AE', GRY: '#8E9CC6', WHT: '#0B1124', PAP: '#070B18', VIO: '#B89DFF', LBLU: '#17305F', LORG: '#4A3412', LRED: '#4E1A2A' } };
+function setPal(neon) { if (neon === NEON && INK !== undefined) return; NEON = neon; ({ INK, RED, BLU, YEL, GRN, GRY, WHT, PAP, VIO, LBLU, LORG, LRED } = PAL[neon ? 'neon' : 'paper']); }
 const HAND = "'Kalam','LXGW WenKai TC','Noto Serif TC',cursive";
 let boil = 0;
 const hsh = n => { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
@@ -1316,7 +1448,6 @@ function drop(g, x, y, r, col, al) { g.globalAlpha = al === undefined ? 1 : al; 
 
 /* ---------- ICoMa scenes ---------- */
 const HANDJ = "'Kalam','Klee One','Noto Serif JP',serif", COP = "'Noto Sans Coptic','Noto Sans',sans-serif";
-const VIO = '#6B4FC8';
 function wf(g, s, x, y, px, col, align, font, al, weight, rot) {
   if (al !== undefined && al <= 0) return; g.save(); g.translate(x, y); if (rot) g.rotate(rot); g.globalAlpha = Math.min(1, al === undefined ? 1 : al);
   g.font = `${weight || 600} ${px}px ${font || HAND}`; g.fillStyle = col || INK; g.textAlign = align || 'left'; g.textBaseline = 'middle'; g.fillText(s, 0, 0); g.restore();
@@ -1335,13 +1466,13 @@ SC.quote = {
   draw(g, t, st, ts) {
     const ax = i => 400 + i * 112, bx = i => 276 + i * 76, AY = 250, BY = 568;
     /* α: Du Fu */
-    washRect(g, 300, AY - 70, 1320, 140, '#C9D6FF', .35 * ease(t / 900));
+    washRect(g, 300, AY - 70, 1320, 140, LBLU, .35 * ease(t / 900));
     wf(g, 'Du Fu 杜甫 · 春望 (757)', 300, AY - 108, 34, GRY, 'left', HANDJ, ease((t - 200) / 600));
     DUFU.forEach((c, i) => { if (c === ' ') return; const u = ease((t - 300 - i * 120) / 420); wf(g, c, ax(i), AY + (1 - u) * 18, 96, INK, 'center', HANDJ, u, 600); });
     if (st < 1) return;
     /* β: Bashō */
     const t1 = ts(1);
-    washRect(g, 200, BY - 56, 1520, 112, '#FFE2B8', .45 * ease(t1 / 900));
+    washRect(g, 200, BY - 56, 1520, 112, LORG, .45 * ease(t1 / 900));
     wf(g, 'Bashō 芭蕉 · おくのほそ道, 平泉 (1689)', 200, BY + 96, 34, GRY, 'left', HANDJ, ease((t1 - 200) / 600));
     BASHO.forEach((c, i) => { if (c === ' ') return; const u = ease((t1 - 400 - i * 70) / 380); wf(g, c, bx(i), BY + (1 - u) * 14, 70, INK, 'center', HANDJ, u, 600); });
     const yf = st >= 4 ? 1 - ease(ts(4) / 500) : 1;
@@ -1409,8 +1540,8 @@ SC.measures = {
     /* edit distance */
     const p2 = ease(ts(2) / 900), L1 = [...'ϫⲉⲡⲁϣⲏⲣⲉ'], L2 = [...'ϫⲉⲡⲁϣⲏⲣⲓ'], cx = 220, cw = 62;
     wf(g, 'edit distance 編集距離', cx, 520, 34, INK, 'left', HANDJ, p2, 600);
-    L1.forEach((c, i) => { const u = ease((ts(2) - i * 70) / 400), last = i === L1.length - 1; washRect(g, cx + i * cw, 556, cw - 6, 62, last ? '#FFD3CB' : WHT, u); rbox(g, cx + i * cw, 556, cw - 6, 62, { seed: 100 + i, w: 2.5, p: u }); wf(g, c, cx + i * cw + cw / 2 - 3, 588, 36, INK, 'center', COP, u, 500); });
-    L2.forEach((c, i) => { const u = ease((ts(2) - 300 - i * 70) / 400), last = i === L2.length - 1; washRect(g, cx + i * cw, 636, cw - 6, 62, last ? '#FFD3CB' : WHT, u); rbox(g, cx + i * cw, 636, cw - 6, 62, { seed: 120 + i, w: 2.5, p: u }); wf(g, c, cx + i * cw + cw / 2 - 3, 668, 36, last ? RED : INK, 'center', COP, u, 500); });
+    L1.forEach((c, i) => { const u = ease((ts(2) - i * 70) / 400), last = i === L1.length - 1; washRect(g, cx + i * cw, 556, cw - 6, 62, last ? LRED : WHT, u); rbox(g, cx + i * cw, 556, cw - 6, 62, { seed: 100 + i, w: 2.5, p: u }); wf(g, c, cx + i * cw + cw / 2 - 3, 588, 36, INK, 'center', COP, u, 500); });
+    L2.forEach((c, i) => { const u = ease((ts(2) - 300 - i * 70) / 400), last = i === L2.length - 1; washRect(g, cx + i * cw, 636, cw - 6, 62, last ? LRED : WHT, u); rbox(g, cx + i * cw, 636, cw - 6, 62, { seed: 120 + i, w: 2.5, p: u }); wf(g, c, cx + i * cw + cw / 2 - 3, 668, 36, last ? RED : INK, 'center', COP, u, 500); });
     rarrow(g, cx + 8 * cw + 28, 600, cx + 8 * cw + 28, 640, { seed: 140, w: 4, col: RED, p: ease((ts(2) - 900) / 400), head: 14 });
     wf(g, '1 edit → 89 %', cx + 9 * cw + 20, 628, 40, RED, 'left', HAND, ease((ts(2) - 1100) / 500), 700);
     if (st < 3) return;
@@ -1660,13 +1791,75 @@ SC.learn = {
     const q2 = ease((ts(4) - 700) / 900); washRect(g, x0, y1 + 86, L * .901 * q2, 40, GRN, .85); wf(g, '0.901 with learning', x0 + L * .901 * q2 + 16, y1 + 106, 30, GRN, 'left', HAND, q2, 700);
   }
 };
+
+/* 7. other tools on one map */
+function lsTool(g, x, y, col, name, note, p, seed, t) {
+  if (p <= 0) return;
+  const ring = clamp(t / 900, 0, 1);
+  if (ring < 1) { g.globalAlpha = (1 - ring) * .7; rcirc(g, x, y, 24 + ring * 70, 24 + ring * 70, { seed: seed + 5, w: 3, col, single: true }); g.globalAlpha = 1; }
+  wash(g, x, y, 22 * p, 22 * p, col, .85 * p, seed); rcirc(g, x, y, 25, 25, { seed, w: 4, p, col: INK });
+  wf(g, name, x + 42, y - 6, 44, INK, 'left', HAND, p, 700);
+  wf(g, note, x + 42, y + 34, 25, GRY, 'left', HANDJ, ease((t - 350) / 500), 600);
+}
+function lsTag(g, x, y, s, col, txt, p, align) {
+  if (p <= 0) return; g.font = `700 25px ${HANDJ}`; const w = g.measureText(s).width + 28, x0 = align === 'center' ? x - w / 2 : x;
+  washRect(g, x0, y - 20, w, 40, col, .9 * p); rbox(g, x0, y - 20, w, 40, { seed: 90 + x % 17, w: 2.5, p, col: INK });
+  wf(g, s, x0 + 14, y + 1, 25, txt, 'left', HANDJ, p, 700);
+}
+SC.landscape = {
+  cam: [[960, 420, 1.03], [960, 420, 1], [960, 420, 1], [960, 420, 1], [960, 420, 1], [960, 420, .99]],
+  draw(g, t, st, ts) {
+    const ox = 330, oy = 730, p0 = ease(t / 900);
+    rarrow(g, ox, oy, 1810, oy, { seed: 3, w: 4, p: p0, head: 22 }); rarrow(g, ox, oy, ox, 112, { seed: 4, w: 4, p: p0, head: 22 });
+    const a = ease((t - 600) / 600);
+    wf(g, 'two texts 二つのテキスト', ox, oy + 36, 26, GRY, 'left', HANDJ, a, 600);
+    wf(g, 'how much text? → 対象の量', 1080, oy + 36, 27, INK, 'center', HANDJ, a, 700);
+    wf(g, 'a whole library 文献群全体', 1810, oy + 36, 26, GRY, 'right', HANDJ, a, 600);
+    wf(g, 'what comes out? 出力', ox + 24, 108, 27, INK, 'left', HANDJ, a, 700);
+    [[205, 'edition', '校訂版'], [430, 'ranked', '順位つき'], [640, 'passage', '箇所の一覧']].forEach(([y, e, z], k) => {
+      const b = ease((t - 900 - k * 200) / 500); wf(g, e, ox - 22, y - 14, 25, GRY, 'right', HAND, b, 700); wf(g, z, ox - 22, y + 16, 21, GRY, 'right', HANDJ, b, 600);
+      rline(g, ox - 10, y, ox + 10, y, { seed: 6 + k, w: 3, p: b, col: GRY });
+    });
+    const dim = st >= 5 ? 1 - .35 * ease(ts(5) / 600) : 1;
+    if (st < 1) return;
+    /* library scale */
+    const t1 = ts(1), cx = 1455, cy = 628, p1 = ease(t1 / 800);
+    g.globalAlpha = dim; wash(g, cx, cy, 345, 102, LBLU, .5 * p1, 11); g.globalAlpha = 1;
+    rcirc(g, cx, cy, 345, 102, { seed: 12, w: 4, p: p1, col: BLU, a0: -2.6 });
+    [['passim', 'n-grams → alignment', 576], ['BLAST', 'letters as amino acids · OCR', 630], ['TextPAIR', 'word shingles → alignment', 684]].forEach(([n, d, y], k) => {
+      const u = ease((t1 - 300 - k * 260) / 500); wf(g, n, 1178, y, 36, INK, 'left', HAND, u, 700); wf(g, d, 1372, y + 2, 25, GRY, 'left', HANDJ, ease((t1 - 550 - k * 260) / 500), 600);
+    });
+    if (st < 2) return;
+    lsTool(g, 830, 490, BLU, 'TRACER', '6 steps · ~700 algorithms', ease(ts(2) / 600), 21, ts(2));
+    if (st < 3) return;
+    lsTool(g, 560, 415, YEL, 'Tesserae', 'Latin · Greek · ≥ 2 shared lemmas', ease(ts(3) / 600), 31, ts(3));
+    if (st < 4) return;
+    const t4 = ts(4);
+    lsTool(g, 520, 200, GRN, 'ICoMa', 'two witnesses · any script', ease(t4 / 600), 41, t4);
+    if (t4 > 0 && t4 < 1400) { const k = ease(t4 / 1400); g.globalAlpha = 1 - k; for (let i = 0; i < 10; i++) { const an = i / 10 * TAU + .3, r0 = 34 + k * 40, r1 = 44 + k * 90; rline(g, 520 + Math.cos(an) * r0, 200 + Math.sin(an) * r0, 520 + Math.cos(an) * r1, 200 + Math.sin(an) * r1, { seed: 60 + i, w: 4, col: GRN, single: true }); } g.globalAlpha = 1; }
+    /* how is a match kept? */
+    const q = k => ease((t4 - 900 - k * 260) / 500);
+    lsTag(g, cx, 504, 'a minimum you set 利用者が決める閾値', LRED, RED, q(0), 'center');
+    lsTag(g, 830 + 42, 566, 'threshold 閾値', LRED, RED, q(1));
+    lsTag(g, 560 + 42, 490, 'rank 順位', LORG, NEON ? YEL : '#8A5E00', q(2));
+    lsTag(g, 520 + 42, 276, 'E-value: tested against chance 偶然と比較', NEON ? '#0E3B2E' : '#D2EFE7', GRN, q(3));
+    if (st < 5) return;
+    /* complementary */
+    const p5 = ease(ts(5) / 1300), pts = [[1712, 560], [1716, 450], [1719, 340], [1718, 240], [1700, 196], [1640, 186], [1500, 189], [1340, 186], [1180, 190], [1020, 187], [870, 190], [726, 190]];
+    rpath(g, pts, { seed: 70, w: 6, col: GRN, p: p5 });
+    if (p5 > .97) { rline(g, 726, 190, 752, 174, { seed: 71, w: 6, col: GRN }); rline(g, 726, 190, 752, 206, { seed: 72, w: 6, col: GRN }); }
+    if (p5 > 0 && p5 < 1) { const f = p5 * (pts.length - 1), i0 = Math.floor(f), i1 = Math.min(pts.length - 1, i0 + 1), fr = f - i0; drop(g, lerp(pts[i0][0], pts[i1][0], fr), lerp(pts[i0][1], pts[i1][1], fr), 11, GRN); }
+    wf(g, 'find at scale, then collate & test', 1680, 236, 32, GRN, 'right', HAND, ease((ts(5) - 900) / 500), 700);
+    wf(g, '大規模に探し、ICoMa で照合・検定', 1680, 278, 28, GRN, 'right', HANDJ, ease((ts(5) - 1100) / 500), 600);
+  }
+};
 let viz = null;
 function vizStart(s) {
   const c = $('canvas.viz', s); if (!c) { viz = null; return; }
   viz = { c, g: c.getContext('2d'), sc: SC[c.dataset.viz], slide: s, t0: performance.now(), last: 0, since: [0, 0, 0, 0, 0, 0, 0, 0], cam: null };
 }
 function vizFrame(now) {
-  const v = viz, sc = v.sc; if (!sc) return; const c = v.c, wpx = Math.round(W * q); if (c.width !== wpx) { c.width = wpx; c.height = Math.round(H * q); }
+  const v = viz, sc = v.sc; if (!sc) return; setPal(!NB); const c = v.c, wpx = Math.round(W * q); if (c.width !== wpx) { c.width = wpx; c.height = Math.round(H * q); }
   const g = v.g, st = +v.slide.dataset.step || 0, t = fxOn ? Math.max(0, now - v.t0) : 8200;
   if (st > v.last) for (let k = v.last + 1; k <= st; k++) v.since[k] = fxOn ? t : t - 9000;
   v.last = st; const ts = k => k <= st ? t - v.since[k] : -1;
@@ -2100,6 +2293,7 @@ function startCounters(s, within, base) {
   countersOf.get(s).forEach(c => {
     if (within && !within.contains(c.el)) return;
     if (!within && buildMode && c.el.closest('.bstep')) return;
+    if (!within && c.el.closest('.fragment')) return;
     const d = c.el.dataset.cd ? +c.el.dataset.cd : Math.max(0, (c.i - base) * U) + 120;
     if (c.el.dataset.cdur) c.dur = +c.el.dataset.cdur;
     runCounter(c, d);
@@ -2178,7 +2372,7 @@ const fragsOf = s => $$('.fragment', s);
 function stepsOf(s) { const f = fragsOf(s).map(el => ({ frag: el })); return buildMode ? groupsOf.get(s).map(g => ({ group: g })).concat(f) : f; }
 function centreOf(el) { const r = el.getBoundingClientRect(), [x, y] = toStage(r.left + r.width / 2, r.top + r.height / 2); return [x, y, (rot ? r.height : r.width) / scale, (rot ? r.width : r.height) / scale]; }
 function showStep(s, st, on, quiet) {
-  if (st.frag) { st.frag.classList.toggle('visible', on); if (on && !quiet && fxOn && !st.frag.classList.contains('stepmark')) { const [x, y, w] = centreOf(st.frag); NB ? splat(x - w / 2 + 10, y, 22, `rgb(${pal[0].map(v => v | 0)})`, 7, 34) : burst(x - w / 2 + 10, y, 34, `rgb(${pal[0].map(v => v | 0)})`, 6, 36); impulse(x, y, 5); } }
+  if (st.frag) { st.frag.classList.toggle('visible', on); if (on && !quiet) startCounters(s, st.frag, 99); if (on && !quiet && fxOn && !st.frag.classList.contains('stepmark')) { const [x, y, w] = centreOf(st.frag); NB ? splat(x - w / 2 + 10, y, 22, `rgb(${pal[0].map(v => v | 0)})`, 7, 34) : burst(x - w / 2 + 10, y, 34, `rgb(${pal[0].map(v => v | 0)})`, 6, 36); impulse(x, y, 5); } }
   else st.group.els.forEach(el => { el.style.setProperty('--base', st.group.i); el.classList.toggle('shown', on); if (on && !quiet) startCounters(s, el, st.group.i); });
 }
 function setSteps(s, n, quiet) { stepsOf(s).forEach((st, k) => showStep(s, st, k < n, quiet)); stepIdx = n; s.dataset.step = fragsOf(s).filter(f => f.classList.contains('visible')).length; hud(); }
@@ -2192,7 +2386,7 @@ function prepare(s, back) {
 /* ---------- arriving on a slide ---------- */
 function ambient(s) {
   const c = cfgOf(s), ch = (NB ? CHN : CH)[c.ch];
-  stage.classList.toggle('paper', NB || s.classList.contains('ink'));
+  stage.classList.toggle('paper', NB); stage.classList.toggle('blueprint', !NB && s.classList.contains('ink'));
   stage.style.setProperty('--acc', `rgb(${ch.acc})`); stage.style.setProperty('--acc-rgb', ch.acc.join(','));
   palT[0] = ch.acc; palT[1] = NB ? iK : WHITE; palT[2] = ch.sec; palT[3] = NB ? iR : c.ch === 2 ? PERI : AMBER;
   bgT = NB ? (c.kind === 'accent' ? [248, 224, 212] : [243, 236, 221]) : c.kind === 'accent' ? [84, 22, 18] : c.kind === 'div' || c.kind === 'end' ? [9, 13, 30] : c.kind === 'hero' ? [6, 9, 18] : [10, 15, 26];
